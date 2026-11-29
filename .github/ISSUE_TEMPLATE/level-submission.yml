@@ -9,8 +9,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you. Make the submission file with the Gunkata app (Submit a level) or by hand as CONTRIBUTING.md describes, then attach it at the bottom of this form.
-        The maintainer plays every level on a headset before adding it, so an answer can take a while.
+        Thank you. Make the submission file with the Gunkata app (Submit a level) or by hand as [CONTRIBUTING.md](https://github.com/mikecerisano/gunkata-levels/blob/main/CONTRIBUTING.md) describes, then attach it in the **Submission file** box near the bottom of this form.
+
+        After you press **Create**: within a minute or two an automatic check comments on the issue whether the file passes. Then the maintainer plays the level on a headset, and either adds it to the library or closes the issue with the reason, so an answer can take a while. GitHub emails you when anything happens here.
   - type: input
     id: level_title
     attributes:
@@ -61,9 +62,11 @@ body:
     id: audio_declaration
     attributes:
       label: Audio
+      description: Nearly every level is sent without its song. Choose the second answer only if you ticked "Include the audio" in the app.
       options:
         - No audio in the file (players fetch it from the link)
         - "Audio included: I have the right to share it"
+      default: 0
     validations:
       required: true
   - type: input
@@ -75,8 +78,8 @@ body:
     id: submission_file
     attributes:
       label: Submission file
-      description: Drag the .gunkata-submission.zip here. Attach one file.
-      placeholder: Drag the .gunkata-submission.zip here
+      description: Attach the one .gunkata-submission.zip the app made (its "Show the file" button shows it in a folder). Drag it into the box below, or click the bar under the box ("Paste, drop, or click to add files") and choose it. Wait until a line ending in .gunkata-submission.zip) appears in the box. GitHub takes ZIP files up to 25 MB.
+      placeholder: Drag the .gunkata-submission.zip here, or click the bar below this box and choose it
     validations:
       required: true
   - type: checkboxes
@@ -86,7 +89,7 @@ body:
       options:
         - label: The file was made by the Gunkata app or by share_level.py pack.
           required: true
-        - label: It passes validate with no problems.
+        - label: The app said "It passed every check" (or validate --strict found no problems).
           required: true
         - label: I have played this level in a headset to the end.
           required: true
