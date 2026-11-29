@@ -12,7 +12,10 @@
   "name": "gunkata-share",
   "version": "3.0.0"
  },
- "source": null,
+ "source": {
+  "kind": "link",
+  "url": "https://www.youtube.com/watch?v=WNZiPMfCppU"
+ },
  "tags": [
   "gothic",
   "siege"
