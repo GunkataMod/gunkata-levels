@@ -1,0 +1,312 @@
+{
+ "format": 2,
+ "title": "Gunkata levels",
+ "tool": {
+  "name": "gunkata-share",
+  "version": "2.0.0"
+ },
+ "levels": [
+  {
+   "slug": "derezzed-grid-pursuit-v26",
+   "path": "derezzed-grid-pursuit-v26/",
+   "manifest": "derezzed-grid-pursuit-v26/manifest.json",
+   "title": "Derezzed - Grid Pursuit v26",
+   "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
+   "song": {
+    "title": "Derezzed",
+    "artist": "Daft Punk"
+   },
+   "mapper": "Gunkata",
+   "duration_seconds": 105.048,
+   "tempo_bpm": 120.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [],
+   "modkit": null,
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary",
+    "Gallop_Forward_BeatShoot"
+   ],
+   "counts": {
+    "prop_models": 99,
+    "model_triangles": 19280,
+    "placed_triangles": 32256,
+    "ground_triangles": 96,
+    "enemies": {
+     "Normal": 95
+    },
+    "obstacles": {
+     "Normal": 46
+    }
+   },
+   "level": "derezzed-grid-pursuit-v26/level.gunkata.zip",
+   "level_sha256": "83dd22ab849c2607305ef562ebabf49cbf52a61e1446109f85469815329ec2a9",
+   "level_bytes": 179519,
+   "cover": "derezzed-grid-pursuit-v26/cover.png",
+   "previews": [
+    "derezzed-grid-pursuit-v26/preview-1.png",
+    "derezzed-grid-pursuit-v26/preview-2.png",
+    "derezzed-grid-pursuit-v26/preview-3.png"
+   ]
+  },
+  {
+   "slug": "derezzed-grid-pursuit-v26-modkit",
+   "path": "derezzed-grid-pursuit-v26-modkit/",
+   "manifest": "derezzed-grid-pursuit-v26-modkit/manifest.json",
+   "title": "Derezzed - Grid Pursuit v26 MODKIT",
+   "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
+   "song": {
+    "title": "Derezzed",
+    "artist": "Daft Punk"
+   },
+   "mapper": "Gunkata",
+   "duration_seconds": 105.048,
+   "tempo_bpm": 120.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "enemySet:Programs",
+    "materials:Flat",
+    "materials:Paint"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary",
+    "Gallop_Forward_BeatShoot"
+   ],
+   "counts": {
+    "prop_models": 99,
+    "model_triangles": 19352,
+    "placed_triangles": 32328,
+    "ground_triangles": 96,
+    "enemies": {
+     "Normal": 95
+    },
+    "obstacles": {
+     "Normal": 46
+    }
+   },
+   "level": "derezzed-grid-pursuit-v26-modkit/level.gunkata.zip",
+   "level_sha256": "90590439d8879c89875b410c1c5e5b9a041b65c29aef103cffd935237844a33e",
+   "level_bytes": 180459,
+   "cover": "derezzed-grid-pursuit-v26-modkit/cover.png",
+   "previews": [
+    "derezzed-grid-pursuit-v26-modkit/preview-1.png",
+    "derezzed-grid-pursuit-v26-modkit/preview-2.png",
+    "derezzed-grid-pursuit-v26-modkit/preview-3.png"
+   ]
+  },
+  {
+   "slug": "for-the-emperor-scrap-basilica-v24",
+   "path": "for-the-emperor-scrap-basilica-v24/",
+   "manifest": "for-the-emperor-scrap-basilica-v24/manifest.json",
+   "title": "For The Emperor - Scrap Basilica v24",
+   "description": "Fight through a trench siege, under a Warhound, as a Thunderhawk comes down over the breach.",
+   "song": {
+    "title": "For The Emperor",
+    "artist": "Nerdburglars"
+   },
+   "mapper": "Gunkata",
+   "duration_seconds": 259.7387,
+   "tempo_bpm": 150.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [],
+   "modkit": null,
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "BeatSpawn_Stationary",
+    "Gallop_Forward_BeatShoot",
+    "Gallop_Forward_NoShoot",
+    "Gallop_Forward_ShootEarly"
+   ],
+   "counts": {
+    "prop_models": 76,
+    "model_triangles": 54787,
+    "placed_triangles": 109948,
+    "ground_triangles": 216,
+    "enemies": {
+     "Normal": 293
+    },
+    "obstacles": {
+     "Normal": 24
+    }
+   },
+   "level": "for-the-emperor-scrap-basilica-v24/level.gunkata.zip",
+   "level_sha256": "e63223ed19ed31765901bc6a4f8a4bdd28363f34d97b3b7359a64634053ab701",
+   "level_bytes": 782317,
+   "cover": "for-the-emperor-scrap-basilica-v24/cover.png",
+   "previews": [
+    "for-the-emperor-scrap-basilica-v24/preview-1.png",
+    "for-the-emperor-scrap-basilica-v24/preview-2.png",
+    "for-the-emperor-scrap-basilica-v24/preview-3.png"
+   ]
+  },
+  {
+   "slug": "for-the-emperor-scrap-basilica-v24-modkit",
+   "path": "for-the-emperor-scrap-basilica-v24-modkit/",
+   "manifest": "for-the-emperor-scrap-basilica-v24-modkit/manifest.json",
+   "title": "For The Emperor - Scrap Basilica v24 MODKIT",
+   "description": "Fight through a trench siege, under a Warhound, as a Thunderhawk comes down over the breach.",
+   "song": {
+    "title": "For The Emperor",
+    "artist": "Nerdburglars"
+   },
+   "mapper": "Gunkata",
+   "duration_seconds": 259.7387,
+   "tempo_bpm": 150.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "enemySet:Marines",
+    "materials:Flat",
+    "materials:Paint"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "BeatSpawn_Stationary",
+    "Gallop_Forward_BeatShoot",
+    "Gallop_Forward_NoShoot",
+    "Gallop_Forward_ShootEarly"
+   ],
+   "counts": {
+    "prop_models": 81,
+    "model_triangles": 59163,
+    "placed_triangles": 121464,
+    "ground_triangles": 216,
+    "enemies": {
+     "Normal": 293
+    },
+    "obstacles": {
+     "Normal": 24
+    }
+   },
+   "level": "for-the-emperor-scrap-basilica-v24-modkit/level.gunkata.zip",
+   "level_sha256": "80576c1e483010d3db38fe162e3a74cfcc6a444517c315edd5a33aeb075b32a0",
+   "level_bytes": 824229,
+   "cover": "for-the-emperor-scrap-basilica-v24-modkit/cover.png",
+   "previews": [
+    "for-the-emperor-scrap-basilica-v24-modkit/preview-1.png",
+    "for-the-emperor-scrap-basilica-v24-modkit/preview-2.png",
+    "for-the-emperor-scrap-basilica-v24-modkit/preview-3.png"
+   ]
+  },
+  {
+   "slug": "genesis-hotel-after-hours-v22",
+   "path": "genesis-hotel-after-hours-v22/",
+   "manifest": "genesis-hotel-after-hours-v22/manifest.json",
+   "title": "Genesis - Hotel After Hours v22",
+   "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
+   "song": {
+    "title": "Genesis",
+    "artist": "Justice"
+   },
+   "mapper": "Gunkata",
+   "duration_seconds": 235.0093,
+   "tempo_bpm": 117.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [],
+   "modkit": null,
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary"
+   ],
+   "counts": {
+    "prop_models": 127,
+    "model_triangles": 28902,
+    "placed_triangles": 128676,
+    "ground_triangles": 392,
+    "enemies": {
+     "Normal": 241
+    },
+    "obstacles": {
+     "Normal": 29
+    }
+   },
+   "level": "genesis-hotel-after-hours-v22/level.gunkata.zip",
+   "level_sha256": "9e7c4350fadb86f789577d84b18a4c77cd9fb2088954f58f11cbdaf21c163328",
+   "level_bytes": 281517,
+   "cover": "genesis-hotel-after-hours-v22/cover.png",
+   "previews": [
+    "genesis-hotel-after-hours-v22/preview-1.png",
+    "genesis-hotel-after-hours-v22/preview-2.png",
+    "genesis-hotel-after-hours-v22/preview-3.png"
+   ]
+  },
+  {
+   "slug": "genesis-hotel-after-hours-v22-modkit",
+   "path": "genesis-hotel-after-hours-v22-modkit/",
+   "manifest": "genesis-hotel-after-hours-v22-modkit/manifest.json",
+   "title": "Genesis - Hotel After Hours v22 MODKIT",
+   "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
+   "song": {
+    "title": "Genesis",
+    "artist": "Justice"
+   },
+   "mapper": "Gunkata",
+   "duration_seconds": 235.0093,
+   "tempo_bpm": 117.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "materials:Flat",
+    "materials:Paint"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary"
+   ],
+   "counts": {
+    "prop_models": 127,
+    "model_triangles": 29454,
+    "placed_triangles": 129228,
+    "ground_triangles": 392,
+    "enemies": {
+     "Normal": 241
+    },
+    "obstacles": {
+     "Normal": 29
+    }
+   },
+   "level": "genesis-hotel-after-hours-v22-modkit/level.gunkata.zip",
+   "level_sha256": "95daab55298e8d834426d6016320f0eb56ad1be17f55bd735944952bfcb79b84",
+   "level_bytes": 290348,
+   "cover": "genesis-hotel-after-hours-v22-modkit/cover.png",
+   "previews": [
+    "genesis-hotel-after-hours-v22-modkit/preview-1.png",
+    "genesis-hotel-after-hours-v22-modkit/preview-2.png",
+    "genesis-hotel-after-hours-v22-modkit/preview-3.png"
+   ]
+  }
+ ]
+}
