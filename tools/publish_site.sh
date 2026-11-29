@@ -126,15 +126,21 @@ else
   echo "gh-pages is now ${COMMIT}."
 fi
 
-step "Waiting for $SITE/index.json"
+step "Waiting for $SITE"
+# Every file at the top of levels/ (index.json, index.html, ratings.json) must be served as it is here.
 sum() { if command -v sha256sum >/dev/null; then sha256sum | cut -d' ' -f1; else shasum -a 256 | cut -d' ' -f1; fi; }
-WANT=$(sum < levels/index.json)
 for attempt in $(seq 1 40); do
-  GOT=$(curl --fail --silent --show-error --location --max-time 30 "$SITE/index.json?publish=$(date +%s)" 2>/dev/null | sum || true)
-  if [ "$GOT" = "$WANT" ]; then
+  STALE=''
+  for file in levels/*.json levels/*.html; do
+    [ -f "$file" ] || continue
+    GOT=$(curl --fail --silent --location --max-time 30 "$SITE/${file#levels/}?publish=$(date +%s)" 2>/dev/null | sum || true)
+    [ "$GOT" = "$(sum < "$file")" ] || STALE="$STALE ${file#levels/}"
+  done
+  if [ -z "$STALE" ]; then
     echo "Published: $SITE/index.json is the index just built ($(python3 -c 'import json,sys; print(len(json.load(open(sys.argv[1]))["levels"]))' levels/index.json) levels)."
     exit 0
   fi
+  echo "  not yet:$STALE"
   sleep 15
 done
-stop "$SITE/index.json is still not the new index after 10 minutes. Look at the repository's Actions tab (pages-build-deployment) and at Settings > Pages (source: the gh-pages branch)."
+stop "$SITE is still not serving the new files after 10 minutes. Look at the repository's Actions tab (pages-build-deployment) and at Settings > Pages (source: the gh-pages branch)."
