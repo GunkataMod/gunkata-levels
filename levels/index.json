@@ -1,9 +1,9 @@
 {
- "format": 2,
+ "format": 3,
  "title": "Gunkata levels",
  "tool": {
   "name": "gunkata-share",
-  "version": "2.0.0"
+  "version": "3.0.0"
  },
  "levels": [
   {
@@ -17,6 +17,24 @@
     "artist": "Daft Punk"
    },
    "mapper": "Gunkata",
+   "source": null,
+   "tags": [
+    "neon-grid",
+    "chase"
+   ],
+   "added": "2026-11-29",
+   "workout": {
+    "squats_per_minute": 7.4,
+    "leans_per_minute": 20.6,
+    "strikes_per_minute": 17.1,
+    "intensity": 52.5
+   },
+   "page": "index.html#derezzed-grid-pursuit-v27",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
    "duration_seconds": 105.048,
    "tempo_bpm": 120.0,
    "difficulties": [
@@ -64,6 +82,24 @@
     "artist": "Daft Punk"
    },
    "mapper": "Gunkata",
+   "source": null,
+   "tags": [
+    "neon-grid",
+    "chase"
+   ],
+   "added": "2026-11-29",
+   "workout": {
+    "squats_per_minute": 7.4,
+    "leans_per_minute": 20.6,
+    "strikes_per_minute": 17.1,
+    "intensity": 52.5
+   },
+   "page": "index.html#derezzed-grid-pursuit-v27-modkit",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
    "duration_seconds": 105.048,
    "tempo_bpm": 120.0,
    "difficulties": [
@@ -118,6 +154,24 @@
     "artist": "Nerdburglars"
    },
    "mapper": "Gunkata",
+   "source": null,
+   "tags": [
+    "gothic",
+    "siege"
+   ],
+   "added": "2026-11-29",
+   "workout": {
+    "squats_per_minute": 3.0,
+    "leans_per_minute": 7.6,
+    "strikes_per_minute": 23.6,
+    "intensity": 37.2
+   },
+   "page": "index.html#for-the-emperor-scrap-basilica-v25",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
    "duration_seconds": 259.7387,
    "tempo_bpm": 150.0,
    "difficulties": [
@@ -166,6 +220,24 @@
     "artist": "Nerdburglars"
    },
    "mapper": "Gunkata",
+   "source": null,
+   "tags": [
+    "gothic",
+    "siege"
+   ],
+   "added": "2026-11-29",
+   "workout": {
+    "squats_per_minute": 3.0,
+    "leans_per_minute": 7.6,
+    "strikes_per_minute": 23.6,
+    "intensity": 37.2
+   },
+   "page": "index.html#for-the-emperor-scrap-basilica-v25-modkit",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
    "duration_seconds": 259.7387,
    "tempo_bpm": 150.0,
    "difficulties": [
@@ -221,6 +293,24 @@
     "artist": "Justice"
    },
    "mapper": "Gunkata",
+   "source": null,
+   "tags": [
+    "hotel",
+    "heist"
+   ],
+   "added": "2026-11-29",
+   "workout": {
+    "squats_per_minute": 1.5,
+    "leans_per_minute": 5.9,
+    "strikes_per_minute": 21.4,
+    "intensity": 30.3
+   },
+   "page": "index.html#genesis-hotel-after-hours-v23",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
    "duration_seconds": 235.0093,
    "tempo_bpm": 117.0,
    "difficulties": [
@@ -267,6 +357,24 @@
     "artist": "Justice"
    },
    "mapper": "Gunkata",
+   "source": null,
+   "tags": [
+    "hotel",
+    "heist"
+   ],
+   "added": "2026-11-29",
+   "workout": {
+    "squats_per_minute": 1.5,
+    "leans_per_minute": 5.9,
+    "strikes_per_minute": 21.4,
+    "intensity": 30.3
+   },
+   "page": "index.html#genesis-hotel-after-hours-v23-modkit",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
    "duration_seconds": 235.0093,
    "tempo_bpm": 117.0,
    "difficulties": [

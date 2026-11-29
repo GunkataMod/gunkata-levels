@@ -1,5 +1,5 @@
 {
- "format": 2,
+ "format": 3,
  "slug": "for-the-emperor-scrap-basilica-v25-modkit",
  "title": "For The Emperor - Scrap Basilica v25 MODKIT",
  "description": "Fight through a trench siege, under a Warhound, as a Thunderhawk comes down over the breach.",
@@ -10,17 +10,30 @@
  "mapper": "Gunkata",
  "tool": {
   "name": "gunkata-share",
-  "version": "2.0.0"
+  "version": "3.0.0"
  },
+ "source": null,
+ "tags": [
+  "gothic",
+  "siege"
+ ],
+ "added": "2026-11-29",
  "duration_seconds": 259.7387,
  "tempo_bpm": 150.0,
  "difficulties": [
   "Normal"
  ],
+ "workout": {
+  "squats_per_minute": 3.0,
+  "leans_per_minute": 7.6,
+  "strikes_per_minute": 23.6,
+  "intensity": 37.2
+ },
  "audio": {
   "file": "song.ogg",
   "sample_rate": 48000,
   "channels": 2,
+  "included": false,
   "fingerprint": {
    "version": 1,
    "sample_rate": 12000,
@@ -87,6 +100,9 @@
    "preview-1.png",
    "preview-2.png",
    "preview-3.png"
-  ]
+  ],
+  "audio": null,
+  "audio_sha256": null,
+  "audio_bytes": null
  }
 }

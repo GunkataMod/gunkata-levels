@@ -1,5 +1,5 @@
 {
- "format": 2,
+ "format": 3,
  "slug": "genesis-hotel-after-hours-v23",
  "title": "Genesis - Hotel After Hours v23",
  "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
@@ -10,17 +10,30 @@
  "mapper": "Gunkata",
  "tool": {
   "name": "gunkata-share",
-  "version": "2.0.0"
+  "version": "3.0.0"
  },
+ "source": null,
+ "tags": [
+  "hotel",
+  "heist"
+ ],
+ "added": "2026-11-29",
  "duration_seconds": 235.0093,
  "tempo_bpm": 117.0,
  "difficulties": [
   "Normal"
  ],
+ "workout": {
+  "squats_per_minute": 1.5,
+  "leans_per_minute": 5.9,
+  "strikes_per_minute": 21.4,
+  "intensity": 30.3
+ },
  "audio": {
   "file": "song.ogg",
   "sample_rate": 48000,
   "channels": 2,
+  "included": false,
   "fingerprint": {
    "version": 1,
    "sample_rate": 12000,
@@ -78,6 +91,9 @@
    "preview-1.png",
    "preview-2.png",
    "preview-3.png"
-  ]
+  ],
+  "audio": null,
+  "audio_sha256": null,
+  "audio_bytes": null
  }
 }

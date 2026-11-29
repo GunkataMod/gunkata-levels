@@ -1,5 +1,5 @@
 {
- "format": 2,
+ "format": 3,
  "slug": "derezzed-grid-pursuit-v27-modkit",
  "title": "Derezzed - Grid Pursuit v27 MODKIT",
  "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
@@ -10,17 +10,30 @@
  "mapper": "Gunkata",
  "tool": {
   "name": "gunkata-share",
-  "version": "2.0.0"
+  "version": "3.0.0"
  },
+ "source": null,
+ "tags": [
+  "neon-grid",
+  "chase"
+ ],
+ "added": "2026-11-29",
  "duration_seconds": 105.048,
  "tempo_bpm": 120.0,
  "difficulties": [
   "Normal"
  ],
+ "workout": {
+  "squats_per_minute": 7.4,
+  "leans_per_minute": 20.6,
+  "strikes_per_minute": 17.1,
+  "intensity": 52.5
+ },
  "audio": {
   "file": "song.ogg",
   "sample_rate": 48000,
   "channels": 2,
+  "included": false,
   "fingerprint": {
    "version": 1,
    "sample_rate": 12000,
@@ -86,6 +99,9 @@
    "preview-1.png",
    "preview-2.png",
    "preview-3.png"
-  ]
+  ],
+  "audio": null,
+  "audio_sha256": null,
+  "audio_bytes": null
  }
 }
