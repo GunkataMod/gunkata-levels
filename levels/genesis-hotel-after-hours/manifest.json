@@ -1,7 +1,8 @@
 {
  "format": 3,
- "slug": "genesis-hotel-after-hours-v23-modkit",
- "title": "Genesis - Hotel After Hours v23 MODKIT",
+ "slug": "genesis-hotel-after-hours",
+ "title": "Genesis - Hotel After Hours",
+ "version": "1.0.0",
  "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
  "song": {
   "title": "Genesis",
@@ -93,8 +94,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "4219c4a6342082ecbe5f6e72e99627e1a67c8a61719641283907689f6a0d9b61",
-  "level_bytes": 267380,
+  "level_sha256": "d00894030135d14e8a6ccfbc74087e8cc510ba845f55855a3c2052fa144ccb2a",
+  "level_bytes": 267369,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

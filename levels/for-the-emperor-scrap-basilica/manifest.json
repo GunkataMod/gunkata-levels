@@ -1,7 +1,8 @@
 {
  "format": 3,
- "slug": "for-the-emperor-scrap-basilica-v25-modkit",
- "title": "For The Emperor - Scrap Basilica v25 MODKIT",
+ "slug": "for-the-emperor-scrap-basilica",
+ "title": "For The Emperor - Scrap Basilica",
+ "version": "1.0.0",
  "description": "Fight through a trench siege, under a Warhound, as a Thunderhawk comes down over the breach.",
  "song": {
   "title": "For The Emperor",
@@ -96,8 +97,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "0dca1eaeaeced58e1edcbe946c45f25a8fee4a30840379e6029e4b7b909a660b",
-  "level_bytes": 824283,
+  "level_sha256": "1203e5652cec9014ca4e5f612a37667d222fb62cd572a2c73385467256686d8b",
+  "level_bytes": 824270,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

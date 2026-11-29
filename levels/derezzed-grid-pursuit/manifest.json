@@ -1,7 +1,8 @@
 {
  "format": 3,
- "slug": "derezzed-grid-pursuit-v27-modkit",
- "title": "Derezzed - Grid Pursuit v27 MODKIT",
+ "slug": "derezzed-grid-pursuit",
+ "title": "Derezzed - Grid Pursuit",
+ "version": "1.0.0",
  "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
  "song": {
   "title": "Derezzed",
@@ -95,8 +96,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "731a935b477b1effc975b8dfaf0ea9b0a67c24ffa5083de98def1c5254256ba8",
-  "level_bytes": 181237,
+  "level_sha256": "072f2eb380e54d5e07266c315fd3163ac6a76594d39f6423ae6f40632725b682",
+  "level_bytes": 181226,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
