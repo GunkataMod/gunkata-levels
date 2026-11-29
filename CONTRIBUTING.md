@@ -2,9 +2,6 @@
 
 Every level here was sent to the maintainer, checked, and played on a headset before it was added. Nothing is added automatically, and levels do not come in through pull requests.
 
-
-**How long it takes.** Submissions are reviewed by hand: each one is played before it is accepted. This can take up to five days. You will get a reply on your submission either way.
-
 ## Send a level
 
 The easy way is the Gunkata app:
@@ -13,9 +10,13 @@ The easy way is the Gunkata app:
 2. Open the app's **Submit a level** page and pick the built level (.zip).
 3. Give the link to the exact recording you charted to, the title, artist, your mapper name, a description and tags.
 4. The app packs the level without its audio, checks it, and tells you in plain words what to fix.
-5. It writes one file, `<slug>.gunkata-submission.zip`, and opens a filled-in issue form here ("Open submission page"). You need a free GitHub account, signed in in your browser.
-6. Attach the file: press "Show the file" in the app and drag the file from that folder into the form's **Submission file** box, or click the bar under that box ("Paste, drop, or click to add files") and choose it. Wait until a line ending in `.gunkata-submission.zip)` appears in the box. GitHub takes ZIP files up to 25 MB; a level without audio is well under 1 MB.
+5. It writes one file, `<slug>.gunkata-submission.zip`, to your Downloads folder, and opens a filled-in issue form here ("Open submission page"). You need a free GitHub account, signed in in your browser.
+6. Attach the file: press "Show the file" in the app and drag the file from your Downloads folder into the form's **Submission file** box, or click the bar under that box ("Paste, drop, or click to add files") and choose it. Wait until a line ending in `.gunkata-submission.zip)` appears in the box. GitHub takes ZIP files up to 25 MB; a level without audio is well under 1 MB.
 7. Check the **Audio** answer, tick the four boxes and press **Create**.
+
+If your level uses enemies, colours or effects that are not in Gunkata yet, also open a pull request on the Gunkata repository with your changes to the mod kit (your assistant can do this for you) and put its link in the submission. The level is added to the library after the kit change is released. The form has a **Kit pull request link** field for it.
+
+Submissions are reviewed by hand: each one is played before it is accepted. This can take up to five days. You will get a reply on your submission either way.
 
 By hand, with the Gunkata repository:
 
@@ -42,6 +43,8 @@ Then open a **Level submission** issue here and attach the ZIP. The ZIP holds on
 - **A cover and at least one preview image** that are yours to share.
 
 ## What happens next
+
+Submissions are reviewed by hand: each one is played before it is accepted. This can take up to five days. You will get a reply on your submission either way.
 
 1. Within a minute or two a check runs on the attached file and comments on the issue what it found. If it names problems, fix them, make the file again, and edit the issue to attach the new file: the check runs again.
 2. The maintainer downloads the level and plays it on their own headset. This is one person's spare time, so it can take days.

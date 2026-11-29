@@ -2,19 +2,18 @@
 # the field ids below (level_title, song_title, ...), so do not rename them without changing the app
 # (app/core/src/submit.rs in the Gunkata repository).
 name: Level submission
-description: "Send a level to the maintainer. It is played on a headset before it is added to the index. Reviewed by hand; can take up to five days."
+description: Send a level to the maintainer. It is played on a headset before it is added to the index.
 title: "Submission: "
 labels: ["submission"]
 body:
-  - type: markdown
-    attributes:
-      value: "Submissions are reviewed by hand: each one is played before it is accepted. This can take up to five days. You will get a reply on your submission either way."
   - type: markdown
     attributes:
       value: |
         Thank you. Make the submission file with the Gunkata app (Submit a level) or by hand as [CONTRIBUTING.md](https://github.com/mikecerisano/gunkata-levels/blob/main/CONTRIBUTING.md) describes, then attach it in the **Submission file** box near the bottom of this form.
 
         After you press **Create**: within a minute or two an automatic check comments on the issue whether the file passes. Then the maintainer plays the level on a headset, and either adds it to the library or closes the issue with the reason, so an answer can take a while. GitHub emails you when anything happens here.
+
+        If your level uses enemies, colours or effects that are not in Gunkata yet, also open a pull request on the Gunkata repository with your changes to the mod kit (your assistant can do this for you) and put its link in the submission. The level is added to the library after the kit change is released.
   - type: input
     id: level_title
     attributes:
@@ -76,11 +75,17 @@ body:
     attributes:
       label: Licence of included audio
       description: Only when audio is included. One of own work, permission, CC0-1.0, CC-BY-4.0 and the others listed in CONTRIBUTING.md.
+  - type: input
+    id: kit_pull_request
+    attributes:
+      label: Kit pull request link
+      description: Optional. Only if the level uses enemies, colours or effects that are not in Gunkata yet. The address of your pull request on the Gunkata repository, like https://github.com/mikecerisano/gunkata/pull/12. The level is added to the library after the kit change is released.
+      placeholder: https://github.com/mikecerisano/gunkata/pull/
   - type: textarea
     id: submission_file
     attributes:
       label: Submission file
-      description: Attach the one .gunkata-submission.zip the app made (its "Show the file" button shows it in a folder). Drag it into the box below, or click the bar under the box ("Paste, drop, or click to add files") and choose it. Wait until a line ending in .gunkata-submission.zip) appears in the box. GitHub takes ZIP files up to 25 MB.
+      description: Attach the one .gunkata-submission.zip the app made (it is in your Downloads folder; the app's "Show the file" button selects it). Drag it into the box below, or click the bar under the box ("Paste, drop, or click to add files") and choose it. Wait until a line ending in .gunkata-submission.zip) appears in the box. GitHub takes ZIP files up to 25 MB.
       placeholder: Drag the .gunkata-submission.zip here, or click the bar below this box and choose it
     validations:
       required: true
@@ -97,3 +102,7 @@ body:
           required: true
         - label: The link is the exact recording the level was charted to.
           required: true
+  - type: markdown
+    attributes:
+      value: |
+        Submissions are reviewed by hand: each one is played before it is accepted. This can take up to five days. You will get a reply on your submission either way.
