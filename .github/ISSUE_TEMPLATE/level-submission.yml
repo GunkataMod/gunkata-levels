@@ -58,15 +58,14 @@ body:
     attributes:
       label: Tags
       description: World or theme, separated by commas. For example "neon, city".
-  - type: dropdown
+  # A text field, not a dropdown: GitHub does not fill a dropdown from the address the app opens, and
+  # drops a dropdown's default when that address fills any other field (tried on 2026-11-29).
+  - type: input
     id: audio_declaration
     attributes:
       label: Audio
-      description: Nearly every level is sent without its song. Choose the second answer only if you ticked "Include the audio" in the app.
-      options:
-        - No audio in the file (players fetch it from the link)
-        - "Audio included: I have the right to share it"
-      default: 0
+      description: The app fills this in. "No audio in the file (players fetch it from the link)" for nearly every level. "Audio included, I have the right to share it" only if you chose to include the song.
+      placeholder: No audio in the file (players fetch it from the link)
     validations:
       required: true
   - type: input
