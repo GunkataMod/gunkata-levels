@@ -1,7 +1,7 @@
 {
  "format": 2,
- "slug": "genesis-hotel-after-hours-v22",
- "title": "Genesis - Hotel After Hours v22",
+ "slug": "genesis-hotel-after-hours-v23",
+ "title": "Genesis - Hotel After Hours v23",
  "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
  "song": {
   "title": "Genesis",
@@ -59,11 +59,11 @@
  ],
  "counts": {
   "prop_models": 127,
-  "model_triangles": 28902,
-  "placed_triangles": 128676,
+  "model_triangles": 27034,
+  "placed_triangles": 126808,
   "ground_triangles": 392,
   "enemies": {
-   "Normal": 241
+   "Normal": 244
   },
   "obstacles": {
    "Normal": 29
@@ -71,8 +71,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "9e7c4350fadb86f789577d84b18a4c77cd9fb2088954f58f11cbdaf21c163328",
-  "level_bytes": 281517,
+  "level_sha256": "7e8227be2c6233b54b7d4eea3066ac292cae20c54a647ee8fea8c73a6a2dd389",
+  "level_bytes": 257764,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

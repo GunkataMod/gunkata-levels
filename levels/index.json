@@ -7,10 +7,10 @@
  },
  "levels": [
   {
-   "slug": "derezzed-grid-pursuit-v26",
-   "path": "derezzed-grid-pursuit-v26/",
-   "manifest": "derezzed-grid-pursuit-v26/manifest.json",
-   "title": "Derezzed - Grid Pursuit v26",
+   "slug": "derezzed-grid-pursuit-v27",
+   "path": "derezzed-grid-pursuit-v27/",
+   "manifest": "derezzed-grid-pursuit-v27/manifest.json",
+   "title": "Derezzed - Grid Pursuit v27",
    "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
    "song": {
     "title": "Derezzed",
@@ -32,32 +32,32 @@
     "Gallop_Forward_BeatShoot"
    ],
    "counts": {
-    "prop_models": 99,
-    "model_triangles": 19280,
-    "placed_triangles": 32256,
+    "prop_models": 105,
+    "model_triangles": 19520,
+    "placed_triangles": 32800,
     "ground_triangles": 96,
     "enemies": {
-     "Normal": 95
+     "Normal": 96
     },
     "obstacles": {
-     "Normal": 46
+     "Normal": 49
     }
    },
-   "level": "derezzed-grid-pursuit-v26/level.gunkata.zip",
-   "level_sha256": "83dd22ab849c2607305ef562ebabf49cbf52a61e1446109f85469815329ec2a9",
-   "level_bytes": 179519,
-   "cover": "derezzed-grid-pursuit-v26/cover.png",
+   "level": "derezzed-grid-pursuit-v27/level.gunkata.zip",
+   "level_sha256": "18fdc3f64e9fa1cd7431bebb831ccad4c116de6997a678ac063ebbcb12164e34",
+   "level_bytes": 180529,
+   "cover": "derezzed-grid-pursuit-v27/cover.png",
    "previews": [
-    "derezzed-grid-pursuit-v26/preview-1.png",
-    "derezzed-grid-pursuit-v26/preview-2.png",
-    "derezzed-grid-pursuit-v26/preview-3.png"
+    "derezzed-grid-pursuit-v27/preview-1.png",
+    "derezzed-grid-pursuit-v27/preview-2.png",
+    "derezzed-grid-pursuit-v27/preview-3.png"
    ]
   },
   {
-   "slug": "derezzed-grid-pursuit-v26-modkit",
-   "path": "derezzed-grid-pursuit-v26-modkit/",
-   "manifest": "derezzed-grid-pursuit-v26-modkit/manifest.json",
-   "title": "Derezzed - Grid Pursuit v26 MODKIT",
+   "slug": "derezzed-grid-pursuit-v27-modkit",
+   "path": "derezzed-grid-pursuit-v27-modkit/",
+   "manifest": "derezzed-grid-pursuit-v27-modkit/manifest.json",
+   "title": "Derezzed - Grid Pursuit v27 MODKIT",
    "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
    "song": {
     "title": "Derezzed",
@@ -86,32 +86,32 @@
     "Gallop_Forward_BeatShoot"
    ],
    "counts": {
-    "prop_models": 99,
-    "model_triangles": 19352,
-    "placed_triangles": 32328,
+    "prop_models": 105,
+    "model_triangles": 19592,
+    "placed_triangles": 32872,
     "ground_triangles": 96,
     "enemies": {
-     "Normal": 95
+     "Normal": 96
     },
     "obstacles": {
-     "Normal": 46
+     "Normal": 49
     }
    },
-   "level": "derezzed-grid-pursuit-v26-modkit/level.gunkata.zip",
-   "level_sha256": "90590439d8879c89875b410c1c5e5b9a041b65c29aef103cffd935237844a33e",
-   "level_bytes": 180459,
-   "cover": "derezzed-grid-pursuit-v26-modkit/cover.png",
+   "level": "derezzed-grid-pursuit-v27-modkit/level.gunkata.zip",
+   "level_sha256": "731a935b477b1effc975b8dfaf0ea9b0a67c24ffa5083de98def1c5254256ba8",
+   "level_bytes": 181237,
+   "cover": "derezzed-grid-pursuit-v27-modkit/cover.png",
    "previews": [
-    "derezzed-grid-pursuit-v26-modkit/preview-1.png",
-    "derezzed-grid-pursuit-v26-modkit/preview-2.png",
-    "derezzed-grid-pursuit-v26-modkit/preview-3.png"
+    "derezzed-grid-pursuit-v27-modkit/preview-1.png",
+    "derezzed-grid-pursuit-v27-modkit/preview-2.png",
+    "derezzed-grid-pursuit-v27-modkit/preview-3.png"
    ]
   },
   {
-   "slug": "for-the-emperor-scrap-basilica-v24",
-   "path": "for-the-emperor-scrap-basilica-v24/",
-   "manifest": "for-the-emperor-scrap-basilica-v24/manifest.json",
-   "title": "For The Emperor - Scrap Basilica v24",
+   "slug": "for-the-emperor-scrap-basilica-v25",
+   "path": "for-the-emperor-scrap-basilica-v25/",
+   "manifest": "for-the-emperor-scrap-basilica-v25/manifest.json",
+   "title": "For The Emperor - Scrap Basilica v25",
    "description": "Fight through a trench siege, under a Warhound, as a Thunderhawk comes down over the breach.",
    "song": {
     "title": "For The Emperor",
@@ -136,30 +136,30 @@
    "counts": {
     "prop_models": 76,
     "model_triangles": 54787,
-    "placed_triangles": 109948,
+    "placed_triangles": 109888,
     "ground_triangles": 216,
     "enemies": {
-     "Normal": 293
+     "Normal": 312
     },
     "obstacles": {
-     "Normal": 24
+     "Normal": 46
     }
    },
-   "level": "for-the-emperor-scrap-basilica-v24/level.gunkata.zip",
-   "level_sha256": "e63223ed19ed31765901bc6a4f8a4bdd28363f34d97b3b7359a64634053ab701",
-   "level_bytes": 782317,
-   "cover": "for-the-emperor-scrap-basilica-v24/cover.png",
+   "level": "for-the-emperor-scrap-basilica-v25/level.gunkata.zip",
+   "level_sha256": "303a836c2574c8bce34149108c7f67a88e1baed0a97a47051631374f03d3b4f8",
+   "level_bytes": 782629,
+   "cover": "for-the-emperor-scrap-basilica-v25/cover.png",
    "previews": [
-    "for-the-emperor-scrap-basilica-v24/preview-1.png",
-    "for-the-emperor-scrap-basilica-v24/preview-2.png",
-    "for-the-emperor-scrap-basilica-v24/preview-3.png"
+    "for-the-emperor-scrap-basilica-v25/preview-1.png",
+    "for-the-emperor-scrap-basilica-v25/preview-2.png",
+    "for-the-emperor-scrap-basilica-v25/preview-3.png"
    ]
   },
   {
-   "slug": "for-the-emperor-scrap-basilica-v24-modkit",
-   "path": "for-the-emperor-scrap-basilica-v24-modkit/",
-   "manifest": "for-the-emperor-scrap-basilica-v24-modkit/manifest.json",
-   "title": "For The Emperor - Scrap Basilica v24 MODKIT",
+   "slug": "for-the-emperor-scrap-basilica-v25-modkit",
+   "path": "for-the-emperor-scrap-basilica-v25-modkit/",
+   "manifest": "for-the-emperor-scrap-basilica-v25-modkit/manifest.json",
+   "title": "For The Emperor - Scrap Basilica v25 MODKIT",
    "description": "Fight through a trench siege, under a Warhound, as a Thunderhawk comes down over the breach.",
    "song": {
     "title": "For The Emperor",
@@ -191,30 +191,30 @@
    "counts": {
     "prop_models": 81,
     "model_triangles": 59163,
-    "placed_triangles": 121464,
+    "placed_triangles": 125100,
     "ground_triangles": 216,
     "enemies": {
-     "Normal": 293
+     "Normal": 312
     },
     "obstacles": {
-     "Normal": 24
+     "Normal": 46
     }
    },
-   "level": "for-the-emperor-scrap-basilica-v24-modkit/level.gunkata.zip",
-   "level_sha256": "80576c1e483010d3db38fe162e3a74cfcc6a444517c315edd5a33aeb075b32a0",
-   "level_bytes": 824229,
-   "cover": "for-the-emperor-scrap-basilica-v24-modkit/cover.png",
+   "level": "for-the-emperor-scrap-basilica-v25-modkit/level.gunkata.zip",
+   "level_sha256": "0dca1eaeaeced58e1edcbe946c45f25a8fee4a30840379e6029e4b7b909a660b",
+   "level_bytes": 824283,
+   "cover": "for-the-emperor-scrap-basilica-v25-modkit/cover.png",
    "previews": [
-    "for-the-emperor-scrap-basilica-v24-modkit/preview-1.png",
-    "for-the-emperor-scrap-basilica-v24-modkit/preview-2.png",
-    "for-the-emperor-scrap-basilica-v24-modkit/preview-3.png"
+    "for-the-emperor-scrap-basilica-v25-modkit/preview-1.png",
+    "for-the-emperor-scrap-basilica-v25-modkit/preview-2.png",
+    "for-the-emperor-scrap-basilica-v25-modkit/preview-3.png"
    ]
   },
   {
-   "slug": "genesis-hotel-after-hours-v22",
-   "path": "genesis-hotel-after-hours-v22/",
-   "manifest": "genesis-hotel-after-hours-v22/manifest.json",
-   "title": "Genesis - Hotel After Hours v22",
+   "slug": "genesis-hotel-after-hours-v23",
+   "path": "genesis-hotel-after-hours-v23/",
+   "manifest": "genesis-hotel-after-hours-v23/manifest.json",
+   "title": "Genesis - Hotel After Hours v23",
    "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
    "song": {
     "title": "Genesis",
@@ -236,31 +236,31 @@
    ],
    "counts": {
     "prop_models": 127,
-    "model_triangles": 28902,
-    "placed_triangles": 128676,
+    "model_triangles": 27034,
+    "placed_triangles": 126808,
     "ground_triangles": 392,
     "enemies": {
-     "Normal": 241
+     "Normal": 244
     },
     "obstacles": {
      "Normal": 29
     }
    },
-   "level": "genesis-hotel-after-hours-v22/level.gunkata.zip",
-   "level_sha256": "9e7c4350fadb86f789577d84b18a4c77cd9fb2088954f58f11cbdaf21c163328",
-   "level_bytes": 281517,
-   "cover": "genesis-hotel-after-hours-v22/cover.png",
+   "level": "genesis-hotel-after-hours-v23/level.gunkata.zip",
+   "level_sha256": "7e8227be2c6233b54b7d4eea3066ac292cae20c54a647ee8fea8c73a6a2dd389",
+   "level_bytes": 257764,
+   "cover": "genesis-hotel-after-hours-v23/cover.png",
    "previews": [
-    "genesis-hotel-after-hours-v22/preview-1.png",
-    "genesis-hotel-after-hours-v22/preview-2.png",
-    "genesis-hotel-after-hours-v22/preview-3.png"
+    "genesis-hotel-after-hours-v23/preview-1.png",
+    "genesis-hotel-after-hours-v23/preview-2.png",
+    "genesis-hotel-after-hours-v23/preview-3.png"
    ]
   },
   {
-   "slug": "genesis-hotel-after-hours-v22-modkit",
-   "path": "genesis-hotel-after-hours-v22-modkit/",
-   "manifest": "genesis-hotel-after-hours-v22-modkit/manifest.json",
-   "title": "Genesis - Hotel After Hours v22 MODKIT",
+   "slug": "genesis-hotel-after-hours-v23-modkit",
+   "path": "genesis-hotel-after-hours-v23-modkit/",
+   "manifest": "genesis-hotel-after-hours-v23-modkit/manifest.json",
+   "title": "Genesis - Hotel After Hours v23 MODKIT",
    "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
    "song": {
     "title": "Genesis",
@@ -288,24 +288,24 @@
    ],
    "counts": {
     "prop_models": 127,
-    "model_triangles": 29454,
-    "placed_triangles": 129228,
+    "model_triangles": 27586,
+    "placed_triangles": 127360,
     "ground_triangles": 392,
     "enemies": {
-     "Normal": 241
+     "Normal": 244
     },
     "obstacles": {
      "Normal": 29
     }
    },
-   "level": "genesis-hotel-after-hours-v22-modkit/level.gunkata.zip",
-   "level_sha256": "95daab55298e8d834426d6016320f0eb56ad1be17f55bd735944952bfcb79b84",
-   "level_bytes": 290348,
-   "cover": "genesis-hotel-after-hours-v22-modkit/cover.png",
+   "level": "genesis-hotel-after-hours-v23-modkit/level.gunkata.zip",
+   "level_sha256": "4219c4a6342082ecbe5f6e72e99627e1a67c8a61719641283907689f6a0d9b61",
+   "level_bytes": 267380,
+   "cover": "genesis-hotel-after-hours-v23-modkit/cover.png",
    "previews": [
-    "genesis-hotel-after-hours-v22-modkit/preview-1.png",
-    "genesis-hotel-after-hours-v22-modkit/preview-2.png",
-    "genesis-hotel-after-hours-v22-modkit/preview-3.png"
+    "genesis-hotel-after-hours-v23-modkit/preview-1.png",
+    "genesis-hotel-after-hours-v23-modkit/preview-2.png",
+    "genesis-hotel-after-hours-v23-modkit/preview-3.png"
    ]
   }
  ]

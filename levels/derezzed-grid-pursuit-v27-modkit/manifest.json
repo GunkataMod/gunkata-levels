@@ -1,7 +1,7 @@
 {
  "format": 2,
- "slug": "derezzed-grid-pursuit-v26-modkit",
- "title": "Derezzed - Grid Pursuit v26 MODKIT",
+ "slug": "derezzed-grid-pursuit-v27-modkit",
+ "title": "Derezzed - Grid Pursuit v27 MODKIT",
  "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
  "song": {
   "title": "Derezzed",
@@ -66,21 +66,21 @@
   "Gallop_Forward_BeatShoot"
  ],
  "counts": {
-  "prop_models": 99,
-  "model_triangles": 19352,
-  "placed_triangles": 32328,
+  "prop_models": 105,
+  "model_triangles": 19592,
+  "placed_triangles": 32872,
   "ground_triangles": 96,
   "enemies": {
-   "Normal": 95
+   "Normal": 96
   },
   "obstacles": {
-   "Normal": 46
+   "Normal": 49
   }
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "90590439d8879c89875b410c1c5e5b9a041b65c29aef103cffd935237844a33e",
-  "level_bytes": 180459,
+  "level_sha256": "731a935b477b1effc975b8dfaf0ea9b0a67c24ffa5083de98def1c5254256ba8",
+  "level_bytes": 181237,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

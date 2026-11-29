@@ -1,7 +1,7 @@
 {
  "format": 2,
- "slug": "for-the-emperor-scrap-basilica-v24",
- "title": "For The Emperor - Scrap Basilica v24",
+ "slug": "for-the-emperor-scrap-basilica-v25",
+ "title": "For The Emperor - Scrap Basilica v25",
  "description": "Fight through a trench siege, under a Warhound, as a Thunderhawk comes down over the breach.",
  "song": {
   "title": "For The Emperor",
@@ -62,19 +62,19 @@
  "counts": {
   "prop_models": 76,
   "model_triangles": 54787,
-  "placed_triangles": 109948,
+  "placed_triangles": 109888,
   "ground_triangles": 216,
   "enemies": {
-   "Normal": 293
+   "Normal": 312
   },
   "obstacles": {
-   "Normal": 24
+   "Normal": 46
   }
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "e63223ed19ed31765901bc6a4f8a4bdd28363f34d97b3b7359a64634053ab701",
-  "level_bytes": 782317,
+  "level_sha256": "303a836c2574c8bce34149108c7f67a88e1baed0a97a47051631374f03d3b4f8",
+  "level_bytes": 782629,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
