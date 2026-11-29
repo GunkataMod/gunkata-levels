@@ -2,10 +2,13 @@
 # the field ids below (level_title, song_title, ...), so do not rename them without changing the app
 # (app/core/src/submit.rs in the Gunkata repository).
 name: Level submission
-description: Send a level to the maintainer. It is played on a headset before it is added to the index.
+description: "Send a level to the maintainer. It is played on a headset before it is added to the index. Reviewed by hand; can take up to five days."
 title: "Submission: "
 labels: ["submission"]
 body:
+  - type: markdown
+    attributes:
+      value: "Submissions are reviewed by hand: each one is played before it is accepted. This can take up to five days. You will get a reply on your submission either way."
   - type: markdown
     attributes:
       value: |

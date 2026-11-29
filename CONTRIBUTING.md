@@ -2,6 +2,9 @@
 
 Every level here was sent to the maintainer, checked, and played on a headset before it was added. Nothing is added automatically, and levels do not come in through pull requests.
 
+
+**How long it takes.** Submissions are reviewed by hand: each one is played before it is accepted. This can take up to five days. You will get a reply on your submission either way.
+
 ## Send a level
 
 The easy way is the Gunkata app:

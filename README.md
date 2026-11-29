@@ -29,3 +29,5 @@ Each level has a rating thread (an issue labelled `level-rating`). Comment `Rati
 | `.github/` | The submission form, and sample workflows that have not run yet |
 
 This is an unofficial fan project, not affiliated with the makers of Pistol Whip or with any artist or label.
+
+Submissions are reviewed by hand: each one is played before it is accepted. This can take up to five days. You will get a reply on your submission either way.
