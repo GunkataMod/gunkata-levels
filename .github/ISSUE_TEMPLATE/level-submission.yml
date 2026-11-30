@@ -11,7 +11,7 @@ body:
       value: |
         Thank you. Make the submission file with the Gunkata app (Submit a level) or by hand as [CONTRIBUTING.md](https://github.com/mikecerisano/gunkata-levels/blob/main/CONTRIBUTING.md) describes, then attach it in the **Submission file** box near the bottom of this form.
 
-        After you press **Create**: within a minute or two an automatic check comments on the issue whether the file passes. Then the maintainer plays the level on a headset, and either adds it to the library or closes the issue with the reason, so an answer can take a while. GitHub emails you when anything happens here.
+        After you press **Create**: within a few minutes an automatic check comments on the issue whether the file passes, and labels it `ready-to-play` or `needs-fixes`. To fix a problem, make the file again and edit the issue to attach the new file: the check runs again. Then the maintainer plays the level on a headset, and either adds it to the library or closes the issue with the reason, so an answer can take a while. GitHub emails you when anything happens here.
 
         A level can bring its own enemies: they are in the submission file as an asset pack (plain data, checked like the level), and the app adds them to a player's game when the level is installed. Only a level that needs something a pack cannot express (a new mechanism, player guns, sounds) also needs a pull request on the Gunkata repository; put its link in the submission, and the level is added after that kit change is released.
   - type: input
