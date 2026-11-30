@@ -26,7 +26,7 @@ permissions:
 
 env:
   GUNKATA_REPOSITORY: mikecerisano/gunkata
-  GUNKATA_REF: ebef562f553882e125605171ce06974b2eef853c              # PLACEHOLDER: a full commit hash
+  GUNKATA_REF: 0571d9cbb7d9674d6379587179995f4670f769e9              # PLACEHOLDER: a full commit hash
 
 concurrency:
   group: submission-${{ github.event.issue.number }}
