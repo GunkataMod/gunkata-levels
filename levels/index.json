@@ -256,10 +256,10 @@
    ],
    "added": "2026-11-30",
    "workout": {
-    "squats_per_minute": 4.0,
-    "leans_per_minute": 13.3,
-    "strikes_per_minute": 22.2,
-    "intensity": 43.5
+    "squats_per_minute": 4.1,
+    "leans_per_minute": 13.7,
+    "strikes_per_minute": 22.8,
+    "intensity": 44.7
    },
    "page": "index.html#halo-theme-ring-assault",
    "audio_included": false,
@@ -267,7 +267,7 @@
    "audio": null,
    "audio_sha256": null,
    "audio_bytes": null,
-   "duration_seconds": 238.336,
+   "duration_seconds": 231.54,
    "tempo_bpm": 174.0,
    "difficulties": [
     "Normal"
@@ -291,9 +291,9 @@
    ],
    "counts": {
     "prop_models": 167,
-    "model_triangles": 80656,
-    "placed_triangles": 174688,
-    "ground_triangles": 204,
+    "model_triangles": 96292,
+    "placed_triangles": 187476,
+    "ground_triangles": 200,
     "enemies": {
      "Normal": 260
     },
@@ -302,8 +302,8 @@
     }
    },
    "level": "halo-theme-ring-assault/level.gunkata.zip",
-   "level_sha256": "353111647505f1da7e149e2c3babf8439e485b397c6de0aece3c10415e01acfb",
-   "level_bytes": 1192187,
+   "level_sha256": "42a84b2a60bc7e08edca1adbfe273194894fa4ac9ece26c2702b61c1b43b972f",
+   "level_bytes": 1475512,
    "cover": "halo-theme-ring-assault/cover.png",
    "previews": [
     "halo-theme-ring-assault/preview-1.png",
