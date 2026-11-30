@@ -80,7 +80,10 @@
     "derezzed-grid-pursuit/preview-1.png",
     "derezzed-grid-pursuit/preview-2.png",
     "derezzed-grid-pursuit/preview-3.png"
-   ]
+   ],
+   "enemies_per_minute": 54.8,
+   "moves_per_minute": 28.0,
+   "intensity_band": "high"
   },
   {
    "slug": "for-the-emperor-scrap-basilica",
@@ -157,7 +160,10 @@
     "for-the-emperor-scrap-basilica/preview-1.png",
     "for-the-emperor-scrap-basilica/preview-2.png",
     "for-the-emperor-scrap-basilica/preview-3.png"
-   ]
+   ],
+   "enemies_per_minute": 72.1,
+   "moves_per_minute": 10.6,
+   "intensity_band": "moderate"
   },
   {
    "slug": "genesis-hotel-after-hours",
@@ -231,7 +237,10 @@
     "genesis-hotel-after-hours/preview-1.png",
     "genesis-hotel-after-hours/preview-2.png",
     "genesis-hotel-after-hours/preview-3.png"
-   ]
+   ],
+   "enemies_per_minute": 62.3,
+   "moves_per_minute": 7.4,
+   "intensity_band": "light"
   },
   {
    "slug": "halo-theme-ring-assault",
@@ -310,6 +319,9 @@
     "halo-theme-ring-assault/preview-2.png",
     "halo-theme-ring-assault/preview-3.png"
    ],
+   "enemies_per_minute": 67.4,
+   "moves_per_minute": 17.8,
+   "intensity_band": "high",
    "packs": [
     {
      "id": "ringassault.covenant",
