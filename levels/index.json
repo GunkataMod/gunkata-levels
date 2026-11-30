@@ -1,5 +1,5 @@
 {
- "format": 3,
+ "format": 4,
  "title": "Gunkata levels",
  "tool": {
   "name": "gunkata-share",
@@ -231,6 +231,121 @@
     "genesis-hotel-after-hours/preview-1.png",
     "genesis-hotel-after-hours/preview-2.png",
     "genesis-hotel-after-hours/preview-3.png"
+   ]
+  },
+  {
+   "slug": "halo-theme-ring-assault",
+   "path": "halo-theme-ring-assault/",
+   "manifest": "halo-theme-ring-assault/manifest.json",
+   "title": "Halo Theme - Ring Assault",
+   "version": "1.0.0",
+   "description": "Under the ring: a beach of wrecked lifeboats, a landing zone, a vault and its bridge of light, and a walker in the snow.",
+   "song": {
+    "title": "Halo Theme (Drum & Bass Version)",
+    "artist": "John B"
+   },
+   "mapper": "Gunkata",
+   "source": {
+    "kind": "link",
+    "url": "https://www.youtube.com/watch?v=wDAy4VsvEWM"
+   },
+   "tags": [
+    "halo",
+    "sci-fi",
+    "journey"
+   ],
+   "added": "2026-11-30",
+   "workout": {
+    "squats_per_minute": 4.0,
+    "leans_per_minute": 13.3,
+    "strikes_per_minute": 22.2,
+    "intensity": 43.5
+   },
+   "page": "index.html#halo-theme-ring-assault",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
+   "duration_seconds": 238.336,
+   "tempo_bpm": 174.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "enemySet:Covenant",
+    "materials:Flat",
+    "materials:Paint"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary",
+    "Gallop_Forward_BeatShoot",
+    "Gallop_Forward_NoShoot"
+   ],
+   "counts": {
+    "prop_models": 167,
+    "model_triangles": 80656,
+    "placed_triangles": 174688,
+    "ground_triangles": 204,
+    "enemies": {
+     "Normal": 260
+    },
+    "obstacles": {
+     "Normal": 69
+    }
+   },
+   "level": "halo-theme-ring-assault/level.gunkata.zip",
+   "level_sha256": "353111647505f1da7e149e2c3babf8439e485b397c6de0aece3c10415e01acfb",
+   "level_bytes": 1192187,
+   "cover": "halo-theme-ring-assault/cover.png",
+   "previews": [
+    "halo-theme-ring-assault/preview-1.png",
+    "halo-theme-ring-assault/preview-2.png",
+    "halo-theme-ring-assault/preview-3.png"
+   ],
+   "packs": [
+    {
+     "id": "ringassault.covenant",
+     "version": "1.1.0",
+     "sha256": "9c443f92465257488e422a971d85449b96b5ce51c68786efda94545b3a440149",
+     "name": "Covenant",
+     "author": "Gunkata",
+     "builtin": false,
+     "enemy_sets": [
+      "Covenant"
+     ],
+     "prop_materials": [],
+     "preview": "halo-theme-ring-assault/pack-ringassault.covenant.png"
+    }
+   ]
+  }
+ ],
+ "packs": [
+  {
+   "id": "ringassault.covenant",
+   "version": "1.1.0",
+   "sha256": "9c443f92465257488e422a971d85449b96b5ce51c68786efda94545b3a440149",
+   "name": "Covenant",
+   "author": "Gunkata",
+   "license": "MIT",
+   "description": "Alien invaders told apart by outline: a short orange Grunt with a pyramid tank on its back (one hit), a tall blue Elite with a swept helmet, four open mandibles and legs bent the other way (two), a grey-brown ape of a Brute with long arms (four), a thin teal Jackal behind a round energy shield, a violet rider on a hover bike, and a floating one-eyed monitor. They fire fat green-white plasma bolts.",
+   "bytes": 435514,
+   "triangles": 7792,
+   "enemy_sets": [
+    "Covenant"
+   ],
+   "prop_materials": [],
+   "path": "halo-theme-ring-assault/packs/ringassault.covenant",
+   "preview": "halo-theme-ring-assault/pack-ringassault.covenant.png",
+   "levels": [
+    "halo-theme-ring-assault"
    ]
   }
  ]
