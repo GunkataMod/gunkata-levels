@@ -1,11 +1,4 @@
 {
  "format": 1,
- "levels": {
-  "intake-test-delete-me": {
-   "login": "mikecerisano",
-   "id": 82949498,
-   "issue": 2,
-   "version": "1.0.0"
-  }
- }
+ "levels": {}
 }
