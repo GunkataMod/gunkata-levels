@@ -27,7 +27,7 @@ permissions:
   contents: read
 
 env:
-  GUNKATA_REPOSITORY: mikecerisano/gunkata
+  GUNKATA_REPOSITORY: GunkataMod/gunkata
   GUNKATA_REF: a140df8bcc0cbc7c0417bc08109fe9c68c3826ba              # PLACEHOLDER: a full commit hash
 
 jobs:

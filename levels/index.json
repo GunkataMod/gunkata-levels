@@ -7,11 +7,125 @@
  },
  "levels": [
   {
+   "slug": "clash-sunken-city",
+   "path": "clash-sunken-city/",
+   "manifest": "clash-sunken-city/manifest.json",
+   "title": "Clash - Sunken City",
+   "version": "1.0.0",
+   "description": "Down past a bronze giant into a sunken art-deco city: neon halls, a diving-suit guardian, and a giant rising from the core as the dome gives way.",
+   "song": {
+    "title": "Clash",
+    "artist": "Caravan Palace"
+   },
+   "mapper": "Gunkata",
+   "source": {
+    "kind": "link",
+    "url": "https://www.youtube.com/watch?v=yebo5ILBMC0"
+   },
+   "tags": [
+    "underwater",
+    "art-deco"
+   ],
+   "added": null,
+   "workout": {
+    "squats_per_minute": 6.0,
+    "leans_per_minute": 14.1,
+    "strikes_per_minute": 19.6,
+    "intensity": 45.7
+   },
+   "page": "index.html#clash-sunken-city",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
+   "duration_seconds": 229.2,
+   "tempo_bpm": 127.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "enemySet:Splicers",
+    "materials:Flat",
+    "materials:Paint",
+    "material:(DoNotEdit)LiveMat_Flat_Amber",
+    "material:(DoNotEdit)LiveMat_Flat_NeonGreen",
+    "material:(DoNotEdit)LiveMat_Flat_NeonPink",
+    "material:(DoNotEdit)LiveMat_Flat_NeonTeal",
+    "material:(DoNotEdit)LiveMat_Paint_DecoCopper",
+    "material:(DoNotEdit)LiveMat_Paint_DecoTeal",
+    "material:(DoNotEdit)LiveMat_Paint_DecoWood",
+    "material:(DoNotEdit)LiveMat_Paint_DeepSea"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary",
+    "BeatSpawn_Stationary_AimOnly",
+    "BeatSpawn_Stationary_NoFire",
+    "Gallop_Forward_NoShoot"
+   ],
+   "counts": {
+    "prop_models": 385,
+    "model_triangles": 248290,
+    "placed_triangles": 415866,
+    "ground_triangles": 196,
+    "enemies": {
+     "Normal": 273
+    },
+    "obstacles": {
+     "Normal": 77
+    }
+   },
+   "level": "clash-sunken-city/level.gunkata.zip",
+   "level_sha256": "cd61c26ff136bc7740ff7d254d127e2a9ffd2f6e532a51927f31a2cb9249614b",
+   "level_bytes": 3552301,
+   "cover": "clash-sunken-city/cover.png",
+   "poster": "clash-sunken-city/poster.jpg",
+   "previews": [
+    "clash-sunken-city/preview-1.png",
+    "clash-sunken-city/preview-2.png",
+    "clash-sunken-city/preview-3.png"
+   ],
+   "enemies_per_minute": 71.5,
+   "moves_per_minute": 20.1,
+   "intensity_band": "high",
+   "packs": [
+    {
+     "id": "sunkencity.splicers",
+     "version": "1.1.0",
+     "sha256": "f5f9ab4a1d64a1ea4765ba1ebedb4026f376a31d9bbf86b349774bfee4561fb2",
+     "name": "Splicers",
+     "author": "Gunkata",
+     "builtin": false,
+     "enemy_sets": [
+      "Splicers"
+     ],
+     "prop_materials": [
+      "(DoNotEdit)LiveMat_Flat_Amber",
+      "(DoNotEdit)LiveMat_Flat_NeonGreen",
+      "(DoNotEdit)LiveMat_Flat_NeonPink",
+      "(DoNotEdit)LiveMat_Flat_NeonTeal",
+      "(DoNotEdit)LiveMat_Paint_DecoCopper",
+      "(DoNotEdit)LiveMat_Paint_DecoTeal",
+      "(DoNotEdit)LiveMat_Paint_DecoWood",
+      "(DoNotEdit)LiveMat_Paint_DeepSea"
+     ],
+     "preview": "clash-sunken-city/pack-sunkencity.splicers.png"
+    }
+   ]
+  },
+  {
    "slug": "derezzed-grid-pursuit",
    "path": "derezzed-grid-pursuit/",
    "manifest": "derezzed-grid-pursuit/manifest.json",
    "title": "Derezzed - Grid Pursuit",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
    "song": {
     "title": "Derezzed",
@@ -28,10 +142,10 @@
    ],
    "added": "2026-11-29",
    "workout": {
-    "squats_per_minute": 7.4,
-    "leans_per_minute": 20.6,
-    "strikes_per_minute": 17.1,
-    "intensity": 52.5
+    "squats_per_minute": 4.6,
+    "leans_per_minute": 28.0,
+    "strikes_per_minute": 9.7,
+    "intensity": 46.9
    },
    "page": "index.html#derezzed-grid-pursuit",
    "audio_included": false,
@@ -58,40 +172,146 @@
     "__DefaultShieldRun",
     "__RobotLand",
     "BeatSpawn_Stationary",
-    "Gallop_Forward_BeatShoot"
+    "Gallop_Forward_BeatShoot",
+    "Run Forward_Shoot",
+    "Run_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 105,
-    "model_triangles": 19592,
-    "placed_triangles": 32872,
+    "prop_models": 149,
+    "model_triangles": 28944,
+    "placed_triangles": 47376,
     "ground_triangles": 96,
     "enemies": {
-     "Normal": 96
+     "Normal": 100
     },
     "obstacles": {
-     "Normal": 49
+     "Normal": 61
     }
    },
    "level": "derezzed-grid-pursuit/level.gunkata.zip",
-   "level_sha256": "072f2eb380e54d5e07266c315fd3163ac6a76594d39f6423ae6f40632725b682",
-   "level_bytes": 181226,
+   "level_sha256": "8e38859284bd80440ebc498f5aba85eabac17604aba4fc1bf5bb16ef88108f20",
+   "level_bytes": 359601,
    "cover": "derezzed-grid-pursuit/cover.png",
+   "poster": "derezzed-grid-pursuit/poster.jpg",
    "previews": [
     "derezzed-grid-pursuit/preview-1.png",
     "derezzed-grid-pursuit/preview-2.png",
     "derezzed-grid-pursuit/preview-3.png"
    ],
-   "enemies_per_minute": 54.8,
-   "moves_per_minute": 28.0,
+   "enemies_per_minute": 57.1,
+   "moves_per_minute": 32.6,
    "intensity_band": "high"
+  },
+  {
+   "slug": "duel-of-the-fates-fall-to-darkness",
+   "path": "duel-of-the-fates-fall-to-darkness/",
+   "manifest": "duel-of-the-fates-fall-to-darkness/manifest.json",
+   "title": "Duel of the Fates - Fall to Darkness",
+   "version": "1.0.0",
+   "description": "A reactor of laser gates, a city under the sea, a works over rivers of lava, and the helmet at the end.",
+   "song": {
+    "title": "Duel Of The Fates",
+    "artist": "Apashe"
+   },
+   "mapper": "Gunkata",
+   "source": {
+    "kind": "link",
+    "url": "https://www.youtube.com/watch?v=5JwMLB3aJu0"
+   },
+   "tags": [
+    "sci-fi",
+    "lava",
+    "sword"
+   ],
+   "added": null,
+   "workout": {
+    "squats_per_minute": 2.7,
+    "leans_per_minute": 14.9,
+    "strikes_per_minute": 22.4,
+    "intensity": 42.7
+   },
+   "page": "index.html#duel-of-the-fates-fall-to-darkness",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
+   "duration_seconds": 197.8707,
+   "tempo_bpm": 147.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "enemySet:Droids",
+    "materials:Flat",
+    "materials:Paint"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary",
+    "BeatSpawn_Stationary_Early",
+    "Gallop_Forward_BeatShoot",
+    "Run_BeatShoot_Stop"
+   ],
+   "counts": {
+    "prop_models": 270,
+    "model_triangles": 95954,
+    "placed_triangles": 288546,
+    "ground_triangles": 172,
+    "enemies": {
+     "Normal": 209
+    },
+    "obstacles": {
+     "Normal": 74
+    }
+   },
+   "level": "duel-of-the-fates-fall-to-darkness/level.gunkata.zip",
+   "level_sha256": "4a45cbec4278fd20d229672048a9920cd4913151b6724c09fd4438cab3cda0e0",
+   "level_bytes": 1245974,
+   "cover": "duel-of-the-fates-fall-to-darkness/cover.png",
+   "poster": "duel-of-the-fates-fall-to-darkness/poster.jpg",
+   "previews": [
+    "duel-of-the-fates-fall-to-darkness/preview-1.png",
+    "duel-of-the-fates-fall-to-darkness/preview-2.png",
+    "duel-of-the-fates-fall-to-darkness/preview-3.png"
+   ],
+   "enemies_per_minute": 63.4,
+   "moves_per_minute": 17.6,
+   "intensity_band": "moderate",
+   "packs": [
+    {
+     "id": "duelfates.droids",
+     "version": "1.3.0",
+     "sha256": "6e5f1f0e49c9b60aac2ab916d548d37cd7c0ad50188d4d0b239870617408bf4b",
+     "name": "Droids",
+     "author": "Gunkata",
+     "builtin": false,
+     "enemy_sets": [
+      "Droids"
+     ],
+     "prop_materials": [
+      "(DoNotEdit)LiveMat_Additive_LaserGlow",
+      "(DoNotEdit)LiveMat_Flat_LaserHeart",
+      "(DoNotEdit)LiveMat_Flat_LaserVeil",
+      "(DoNotEdit)LiveMat_Glass_LaserWall"
+     ],
+     "preview": "duel-of-the-fates-fall-to-darkness/pack-duelfates.droids.png"
+    }
+   ]
   },
   {
    "slug": "for-the-emperor-scrap-basilica",
    "path": "for-the-emperor-scrap-basilica/",
    "manifest": "for-the-emperor-scrap-basilica/manifest.json",
    "title": "For The Emperor - Scrap Basilica",
-   "version": "1.0.0",
-   "description": "Fight through a trench siege, under a Warhound, as a Thunderhawk comes down over the breach.",
+   "version": "2.0.0",
+   "description": "Fight through a trench siege under a striding war machine, as a gunship comes down over the breach.",
    "song": {
     "title": "For The Emperor",
     "artist": "Nerdburglars"
@@ -107,10 +327,10 @@
    ],
    "added": "2026-11-29",
    "workout": {
-    "squats_per_minute": 3.0,
-    "leans_per_minute": 7.6,
-    "strikes_per_minute": 23.6,
-    "intensity": 37.2
+    "squats_per_minute": 5.9,
+    "leans_per_minute": 17.2,
+    "strikes_per_minute": 18.3,
+    "intensity": 47.3
    },
    "page": "index.html#for-the-emperor-scrap-basilica",
    "audio_included": false,
@@ -118,7 +338,7 @@
    "audio": null,
    "audio_sha256": null,
    "audio_bytes": null,
-   "duration_seconds": 259.7387,
+   "duration_seconds": 255.1,
    "tempo_bpm": 150.0,
    "difficulties": [
     "Normal"
@@ -138,39 +358,43 @@
     "BeatSpawn_Stationary",
     "Gallop_Forward_BeatShoot",
     "Gallop_Forward_NoShoot",
-    "Gallop_Forward_ShootEarly"
+    "Gallop_Forward_ShootEarly",
+    "Run Forward_Shoot",
+    "Run_Shoot_Stop",
+    "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 81,
-    "model_triangles": 59163,
-    "placed_triangles": 125100,
+    "prop_models": 129,
+    "model_triangles": 84907,
+    "placed_triangles": 185436,
     "ground_triangles": 216,
     "enemies": {
-     "Normal": 312
+     "Normal": 347
     },
     "obstacles": {
-     "Normal": 46
+     "Normal": 104
     }
    },
    "level": "for-the-emperor-scrap-basilica/level.gunkata.zip",
-   "level_sha256": "1203e5652cec9014ca4e5f612a37667d222fb62cd572a2c73385467256686d8b",
-   "level_bytes": 824270,
+   "level_sha256": "718388b08d4108231c6820d00ed6727a2ca6451b9df7ac56bdc65709f42df205",
+   "level_bytes": 1235632,
    "cover": "for-the-emperor-scrap-basilica/cover.png",
+   "poster": "for-the-emperor-scrap-basilica/poster.jpg",
    "previews": [
     "for-the-emperor-scrap-basilica/preview-1.png",
     "for-the-emperor-scrap-basilica/preview-2.png",
     "for-the-emperor-scrap-basilica/preview-3.png"
    ],
-   "enemies_per_minute": 72.1,
-   "moves_per_minute": 10.6,
-   "intensity_band": "moderate"
+   "enemies_per_minute": 81.6,
+   "moves_per_minute": 23.1,
+   "intensity_band": "high"
   },
   {
    "slug": "genesis-hotel-after-hours",
    "path": "genesis-hotel-after-hours/",
    "manifest": "genesis-hotel-after-hours/manifest.json",
    "title": "Genesis - Hotel After Hours",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
    "song": {
     "title": "Genesis",
@@ -187,10 +411,10 @@
    ],
    "added": "2026-11-29",
    "workout": {
-    "squats_per_minute": 1.5,
-    "leans_per_minute": 5.9,
+    "squats_per_minute": 2.0,
+    "leans_per_minute": 15.1,
     "strikes_per_minute": 21.4,
-    "intensity": 30.3
+    "intensity": 40.5
    },
    "page": "index.html#genesis-hotel-after-hours",
    "audio_included": false,
@@ -215,39 +439,44 @@
     "__DefaultEnemySequence",
     "__DefaultShieldRun",
     "__RobotLand",
-    "BeatSpawn_Stationary"
+    "BeatSpawn_Stationary",
+    "Run Forward_Shoot",
+    "Run_BeatShoot_Stop",
+    "Stationary_Early",
+    "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 127,
-    "model_triangles": 27586,
-    "placed_triangles": 127360,
+    "prop_models": 155,
+    "model_triangles": 34598,
+    "placed_triangles": 168212,
     "ground_triangles": 392,
     "enemies": {
-     "Normal": 244
+     "Normal": 254
     },
     "obstacles": {
-     "Normal": 29
+     "Normal": 67
     }
    },
    "level": "genesis-hotel-after-hours/level.gunkata.zip",
-   "level_sha256": "d00894030135d14e8a6ccfbc74087e8cc510ba845f55855a3c2052fa144ccb2a",
-   "level_bytes": 267369,
+   "level_sha256": "a8f3b06a187c99bf1f24521d84942d951cbab8005965ca50308a4d9eb2740be5",
+   "level_bytes": 398104,
    "cover": "genesis-hotel-after-hours/cover.png",
+   "poster": "genesis-hotel-after-hours/poster.jpg",
    "previews": [
     "genesis-hotel-after-hours/preview-1.png",
     "genesis-hotel-after-hours/preview-2.png",
     "genesis-hotel-after-hours/preview-3.png"
    ],
-   "enemies_per_minute": 62.3,
-   "moves_per_minute": 7.4,
-   "intensity_band": "light"
+   "enemies_per_minute": 64.8,
+   "moves_per_minute": 17.1,
+   "intensity_band": "high"
   },
   {
    "slug": "halo-theme-ring-assault",
    "path": "halo-theme-ring-assault/",
    "manifest": "halo-theme-ring-assault/manifest.json",
    "title": "Halo Theme - Ring Assault",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "description": "Under the ring: a beach of wrecked lifeboats, a landing zone, a vault and its bridge of light, and a walker in the snow.",
    "song": {
     "title": "Halo Theme (Drum & Bass Version)",
@@ -259,16 +488,16 @@
     "url": "https://www.youtube.com/watch?v=wDAy4VsvEWM"
    },
    "tags": [
-    "halo",
     "sci-fi",
-    "journey"
+    "journey",
+    "snow"
    ],
    "added": "2026-11-30",
    "workout": {
     "squats_per_minute": 4.1,
-    "leans_per_minute": 13.7,
-    "strikes_per_minute": 22.8,
-    "intensity": 44.7
+    "leans_per_minute": 22.3,
+    "strikes_per_minute": 11.1,
+    "intensity": 41.6
    },
    "page": "index.html#halo-theme-ring-assault",
    "audio_included": false,
@@ -292,35 +521,39 @@
    },
    "sequences": [
     "__DefaultEnemySequence",
+    "__DefaultEnemySequence_EarlyFire",
     "__DefaultShieldRun",
     "__RobotLand",
     "BeatSpawn_Stationary",
+    "BeatSpawn_Stationary_Early",
     "Gallop_Forward_BeatShoot",
-    "Gallop_Forward_NoShoot"
+    "Gallop_Forward_NoShoot",
+    "Run_BeatShoot_Stop"
    ],
    "counts": {
-    "prop_models": 167,
-    "model_triangles": 96292,
-    "placed_triangles": 187476,
+    "prop_models": 286,
+    "model_triangles": 112014,
+    "placed_triangles": 193112,
     "ground_triangles": 200,
     "enemies": {
-     "Normal": 260
+     "Normal": 241
     },
     "obstacles": {
-     "Normal": 69
+     "Normal": 102
     }
    },
    "level": "halo-theme-ring-assault/level.gunkata.zip",
-   "level_sha256": "42a84b2a60bc7e08edca1adbfe273194894fa4ac9ece26c2702b61c1b43b972f",
-   "level_bytes": 1475512,
+   "level_sha256": "79451e53879658dcdfaccc0f7461635e40e2fe49586e28fa309169d473f9a1b2",
+   "level_bytes": 1662428,
    "cover": "halo-theme-ring-assault/cover.png",
+   "poster": "halo-theme-ring-assault/poster.jpg",
    "previews": [
     "halo-theme-ring-assault/preview-1.png",
     "halo-theme-ring-assault/preview-2.png",
     "halo-theme-ring-assault/preview-3.png"
    ],
-   "enemies_per_minute": 67.4,
-   "moves_per_minute": 17.8,
+   "enemies_per_minute": 62.5,
+   "moves_per_minute": 26.4,
    "intensity_band": "high",
    "packs": [
     {
@@ -337,9 +570,446 @@
      "preview": "halo-theme-ring-assault/pack-ringassault.covenant.png"
     }
    ]
+  },
+  {
+   "slug": "he-s-a-pirate-black-tide",
+   "path": "he-s-a-pirate-black-tide/",
+   "manifest": "he-s-a-pirate-black-tide/manifest.json",
+   "title": "He's A Pirate - Black Tide",
+   "version": "1.0.0",
+   "description": "A port under the guns of a black ship, a cave of cursed gold, a battle at sea, and the beast from the deep.",
+   "song": {
+    "title": "He's A Pirate",
+    "artist": "Blasterjaxx"
+   },
+   "mapper": "Gunkata",
+   "source": {
+    "kind": "link",
+    "url": "https://www.youtube.com/watch?v=Ff1DoJghzLM"
+   },
+   "tags": [
+    "pirates",
+    "sea"
+   ],
+   "added": null,
+   "workout": {
+    "squats_per_minute": 4.3,
+    "leans_per_minute": 16.4,
+    "strikes_per_minute": 13.4,
+    "intensity": 38.4
+   },
+   "page": "index.html#he-s-a-pirate-black-tide",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
+   "duration_seconds": 183.18,
+   "tempo_bpm": 135.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "enemySet:CursedCrew",
+    "materials:Flat",
+    "materials:Paint",
+    "material:(DoNotEdit)LiveMat_Paint_BeachSand",
+    "material:(DoNotEdit)LiveMat_Paint_WetSand"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Run_Shoot_Stop",
+    "BeatSpawn_Stationary",
+    "Gallop_Forward_NoShoot"
+   ],
+   "counts": {
+    "prop_models": 362,
+    "model_triangles": 232154,
+    "placed_triangles": 371034,
+    "ground_triangles": 164,
+    "enemies": {
+     "Normal": 198
+    },
+    "obstacles": {
+     "Normal": 63
+    }
+   },
+   "level": "he-s-a-pirate-black-tide/level.gunkata.zip",
+   "level_sha256": "e5cf87ade97a56a9d3660703f23e8cae969f1187b217961bef1e95c8461aca59",
+   "level_bytes": 3696580,
+   "cover": "he-s-a-pirate-black-tide/cover.png",
+   "poster": "he-s-a-pirate-black-tide/poster.jpg",
+   "previews": [
+    "he-s-a-pirate-black-tide/preview-1.png",
+    "he-s-a-pirate-black-tide/preview-2.png",
+    "he-s-a-pirate-black-tide/preview-3.png"
+   ],
+   "enemies_per_minute": 64.9,
+   "moves_per_minute": 20.7,
+   "intensity_band": "high",
+   "packs": [
+    {
+     "id": "blacktide.cursedcrew",
+     "version": "1.1.0",
+     "sha256": "d2a416cfba10a8dd063b895e43d2b04bb2ddcb5f3e7eb15d6b3c645ad6ee5181",
+     "name": "CursedCrew",
+     "author": "Gunkata",
+     "builtin": false,
+     "enemy_sets": [
+      "CursedCrew"
+     ],
+     "prop_materials": [
+      "(DoNotEdit)LiveMat_Paint_BeachSand",
+      "(DoNotEdit)LiveMat_Paint_WetSand"
+     ],
+     "preview": "he-s-a-pirate-black-tide/pack-blacktide.cursedcrew.png"
+    }
+   ]
+  },
+  {
+   "slug": "main-theme-rebel-run",
+   "path": "main-theme-rebel-run/",
+   "manifest": "main-theme-rebel-run/manifest.json",
+   "title": "Main Theme - Rebel Run",
+   "version": "1.0.0",
+   "description": "A desert under two suns, trenches on an ice world under a walker, and a hover-bike chase through a forest of giant trees to the bunker.",
+   "song": {
+    "title": "Main Theme",
+    "artist": "Waves Grey"
+   },
+   "mapper": "Gunkata",
+   "source": {
+    "kind": "link",
+    "url": "https://www.youtube.com/watch?v=E38UQ-YhKYI"
+   },
+   "tags": [
+    "sci-fi",
+    "desert",
+    "snow",
+    "chase"
+   ],
+   "added": null,
+   "workout": {
+    "squats_per_minute": 8.0,
+    "leans_per_minute": 32.7,
+    "strikes_per_minute": 7.1,
+    "intensity": 55.8
+   },
+   "page": "index.html#main-theme-rebel-run",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
+   "duration_seconds": 194.3507,
+   "tempo_bpm": 128.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "enemySet:Imperials",
+    "materials:Flat",
+    "materials:Paint",
+    "material:(DoNotEdit)LiveMat_Flat_SkyBlue",
+    "material:(DoNotEdit)LiveMat_Flat_SkyHaze",
+    "material:(DoNotEdit)LiveMat_Flat_SunPale",
+    "material:(DoNotEdit)LiveMat_Paint_DesertSand",
+    "material:(DoNotEdit)LiveMat_Paint_PackedSand",
+    "material:(DoNotEdit)LiveMat_Paint_RobeBrown",
+    "material:(DoNotEdit)LiveMat_Paint_RustBrown",
+    "material:(DoNotEdit)LiveMat_Paint_Sandstone"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary",
+    "Gallop_Forward_BeatShoot"
+   ],
+   "counts": {
+    "prop_models": 185,
+    "model_triangles": 98846,
+    "placed_triangles": 198678,
+    "ground_triangles": 172,
+    "enemies": {
+     "Normal": 160
+    },
+    "obstacles": {
+     "Normal": 132
+    }
+   },
+   "level": "main-theme-rebel-run/level.gunkata.zip",
+   "level_sha256": "e025b3e8ee91fb0a9fffc1cdb81efa53ca821883feb172d7bb0372a3b89c3369",
+   "level_bytes": 1446578,
+   "cover": "main-theme-rebel-run/cover.png",
+   "poster": "main-theme-rebel-run/poster.jpg",
+   "previews": [
+    "main-theme-rebel-run/preview-1.png",
+    "main-theme-rebel-run/preview-2.png",
+    "main-theme-rebel-run/preview-3.png"
+   ],
+   "enemies_per_minute": 49.4,
+   "moves_per_minute": 40.7,
+   "intensity_band": "high",
+   "packs": [
+    {
+     "id": "maintheme.imperials",
+     "version": "2.3.0",
+     "sha256": "2bb6535f52b1e3274c0c20181694854936423b4ad702c5de7c8d54bf29436e92",
+     "name": "Imperials",
+     "author": "Gunkata",
+     "builtin": false,
+     "enemy_sets": [
+      "Imperials"
+     ],
+     "prop_materials": [
+      "(DoNotEdit)LiveMat_Additive_BlastGlow",
+      "(DoNotEdit)LiveMat_Additive_CoreWhite",
+      "(DoNotEdit)LiveMat_Additive_RingFire",
+      "(DoNotEdit)LiveMat_Flat_SkyBlue",
+      "(DoNotEdit)LiveMat_Flat_SkyHaze",
+      "(DoNotEdit)LiveMat_Flat_SunPale",
+      "(DoNotEdit)LiveMat_Paint_DesertSand",
+      "(DoNotEdit)LiveMat_Paint_PackedSand",
+      "(DoNotEdit)LiveMat_Paint_RobeBrown",
+      "(DoNotEdit)LiveMat_Paint_RustBrown",
+      "(DoNotEdit)LiveMat_Paint_Sandstone"
+     ],
+     "preview": "main-theme-rebel-run/pack-maintheme.imperials.png"
+    }
+   ]
+  },
+  {
+   "slug": "mona-lisa-overdrive-system-failure",
+   "path": "mona-lisa-overdrive-system-failure/",
+   "manifest": "mona-lisa-overdrive-system-failure/manifest.json",
+   "title": "Mona Lisa Overdrive - System Failure",
+   "version": "1.0.0",
+   "description": "A government lobby, a rooftop among night towers, and a freeway chase on a trailer deck, until the world dissolves into falling code.",
+   "song": {
+    "title": "Mona Lisa Overdrive",
+    "artist": "Juno Reactor"
+   },
+   "mapper": "Gunkata",
+   "source": {
+    "kind": "link",
+    "url": "https://www.youtube.com/watch?v=QQsf8wRiEoc"
+   },
+   "tags": [
+    "action",
+    "city"
+   ],
+   "added": null,
+   "workout": {
+    "squats_per_minute": 7.9,
+    "leans_per_minute": 9.1,
+    "strikes_per_minute": 11.3,
+    "intensity": 36.2
+   },
+   "page": "index.html#mona-lisa-overdrive-system-failure",
+   "audio_included": false,
+   "audio_licence": null,
+   "audio": null,
+   "audio_sha256": null,
+   "audio_bytes": null,
+   "duration_seconds": 244.38,
+   "tempo_bpm": 137.0,
+   "difficulties": [
+    "Normal"
+   ],
+   "requires": [
+    "obstacleSet:Hidden",
+    "enemySet:Agents",
+    "materials:Flat",
+    "materials:Paint",
+    "material:(DoNotEdit)LiveMat_Flat_Code",
+    "material:(DoNotEdit)LiveMat_Paint_Asphalt",
+    "material:(DoNotEdit)LiveMat_Paint_Concrete",
+    "material:(DoNotEdit)LiveMat_Paint_Glass",
+    "material:(DoNotEdit)LiveMat_Paint_Marble",
+    "material:(DoNotEdit)LiveMat_Paint_MarbleVein"
+   ],
+   "modkit": {
+    "game_version": "1.6.0.2"
+   },
+   "sequences": [
+    "__DefaultEnemySequence",
+    "__DefaultShieldRun",
+    "__RobotLand",
+    "BeatSpawn_Stationary",
+    "Gallop_Forward_BeatShoot",
+    "Gallop_Forward_NoShoot",
+    "Run Forward_Shoot",
+    "Run_Shoot_Stop",
+    "Walk_Shoot_Stop"
+   ],
+   "counts": {
+    "prop_models": 289,
+    "model_triangles": 231434,
+    "placed_triangles": 487186,
+    "ground_triangles": 208,
+    "enemies": {
+     "Normal": 243
+    },
+    "obstacles": {
+     "Normal": 69
+    }
+   },
+   "level": "mona-lisa-overdrive-system-failure/level.gunkata.zip",
+   "level_sha256": "4171bac2d971b05ec2fe3be8ecf52890e8500b1a8e09b655362c89f4465cbd2f",
+   "level_bytes": 2685200,
+   "cover": "mona-lisa-overdrive-system-failure/cover.png",
+   "poster": "mona-lisa-overdrive-system-failure/poster.jpg",
+   "previews": [
+    "mona-lisa-overdrive-system-failure/preview-1.png",
+    "mona-lisa-overdrive-system-failure/preview-2.png",
+    "mona-lisa-overdrive-system-failure/preview-3.png"
+   ],
+   "enemies_per_minute": 59.7,
+   "moves_per_minute": 17.0,
+   "intensity_band": "moderate",
+   "packs": [
+    {
+     "id": "overdrive.agents",
+     "version": "1.1.0",
+     "sha256": "4b5040f2ca9ff972d024fa97ce904a6b0e3abfcb810e95499f5864098f0c2f00",
+     "name": "Agents",
+     "author": "Gunkata",
+     "builtin": false,
+     "enemy_sets": [
+      "Agents"
+     ],
+     "prop_materials": [
+      "(DoNotEdit)LiveMat_Flat_Code",
+      "(DoNotEdit)LiveMat_Paint_Asphalt",
+      "(DoNotEdit)LiveMat_Paint_Concrete",
+      "(DoNotEdit)LiveMat_Paint_Glass",
+      "(DoNotEdit)LiveMat_Paint_Marble",
+      "(DoNotEdit)LiveMat_Paint_MarbleVein"
+     ],
+     "preview": "mona-lisa-overdrive-system-failure/pack-overdrive.agents.png"
+    }
+   ]
   }
  ],
  "packs": [
+  {
+   "id": "blacktide.cursedcrew",
+   "version": "1.1.0",
+   "sha256": "d2a416cfba10a8dd063b895e43d2b04bb2ddcb5f3e7eb15d6b3c645ad6ee5181",
+   "name": "CursedCrew",
+   "author": "Gunkata",
+   "license": "MIT",
+   "description": "A cursed pirate crew told apart by outline: a bandanaed skeleton deckhand in a torn shirt (one hit), a crimson officer in a tricorn and long coat with a cutlass (two), the tentacle-bearded sea captain in a horned hat with a crab claw (four), a sailor behind a hatch grating, a skeleton riding a sea beast, and a lit powder bomb. They fire musket balls.",
+   "bytes": 505926,
+   "triangles": 8718,
+   "enemy_sets": [
+    "CursedCrew"
+   ],
+   "prop_materials": [
+    "(DoNotEdit)LiveMat_Paint_BeachSand",
+    "(DoNotEdit)LiveMat_Paint_WetSand"
+   ],
+   "path": "he-s-a-pirate-black-tide/packs/blacktide.cursedcrew",
+   "preview": "he-s-a-pirate-black-tide/pack-blacktide.cursedcrew.png",
+   "levels": [
+    "he-s-a-pirate-black-tide"
+   ]
+  },
+  {
+   "id": "duelfates.droids",
+   "version": "1.3.0",
+   "sha256": "6e5f1f0e49c9b60aac2ab916d548d37cd7c0ad50188d4d0b239870617408bf4b",
+   "name": "Droids",
+   "author": "Gunkata",
+   "license": "MIT",
+   "description": "A droid army told apart by outline: a rod-thin sand battle droid with a snouted head (one hit), a dark blue barrel-chested super droid with club forearms (two), a copper three-legged destroyer with twin arm cannons (four), the destroyer behind a blue bubble shield, a small black probe with a red eye, and a battle droid on a one-seat flying platform. They fire red bolts.",
+   "bytes": 474224,
+   "triangles": 8132,
+   "enemy_sets": [
+    "Droids"
+   ],
+   "prop_materials": [
+    "(DoNotEdit)LiveMat_Additive_LaserGlow",
+    "(DoNotEdit)LiveMat_Flat_LaserHeart",
+    "(DoNotEdit)LiveMat_Flat_LaserVeil",
+    "(DoNotEdit)LiveMat_Glass_LaserWall"
+   ],
+   "path": "duel-of-the-fates-fall-to-darkness/packs/duelfates.droids",
+   "preview": "duel-of-the-fates-fall-to-darkness/pack-duelfates.droids.png",
+   "levels": [
+    "duel-of-the-fates-fall-to-darkness"
+   ]
+  },
+  {
+   "id": "maintheme.imperials",
+   "version": "2.3.0",
+   "sha256": "2bb6535f52b1e3274c0c20181694854936423b4ad702c5de7c8d54bf29436e92",
+   "name": "Imperials",
+   "author": "Gunkata",
+   "license": "MIT",
+   "description": "An empire's soldiers, sculpted from the films' costumes and told apart by outline: a white armoured trooper with the domed, frowning helmet and shoulder bells (one hit), a taller fighter pilot in black with breather hoses and a lit chest box (two), a tall crimson guard in a floor-length robe and cape with a pointed face plate and a pike (four), a snow trooper with a brimmed helmet, cowl and skirt behind a blast shield, a scout on a speeder bike and a floating probe droid. They fire red bolts.",
+   "bytes": 629039,
+   "triangles": 11388,
+   "enemy_sets": [
+    "Imperials"
+   ],
+   "prop_materials": [
+    "(DoNotEdit)LiveMat_Additive_BlastGlow",
+    "(DoNotEdit)LiveMat_Additive_CoreWhite",
+    "(DoNotEdit)LiveMat_Additive_RingFire",
+    "(DoNotEdit)LiveMat_Flat_SkyBlue",
+    "(DoNotEdit)LiveMat_Flat_SkyHaze",
+    "(DoNotEdit)LiveMat_Flat_SunPale",
+    "(DoNotEdit)LiveMat_Paint_DesertSand",
+    "(DoNotEdit)LiveMat_Paint_PackedSand",
+    "(DoNotEdit)LiveMat_Paint_RobeBrown",
+    "(DoNotEdit)LiveMat_Paint_RustBrown",
+    "(DoNotEdit)LiveMat_Paint_Sandstone"
+   ],
+   "path": "main-theme-rebel-run/packs/maintheme.imperials",
+   "preview": "main-theme-rebel-run/pack-maintheme.imperials.png",
+   "levels": [
+    "main-theme-rebel-run"
+   ]
+  },
+  {
+   "id": "overdrive.agents",
+   "version": "1.1.0",
+   "sha256": "4b5040f2ca9ff972d024fa97ce904a6b0e3abfcb810e95499f5864098f0c2f00",
+   "name": "Agents",
+   "author": "Gunkata",
+   "license": "MIT",
+   "description": "The people of a simulated city turned against the player, told apart by outline: a security guard in a peaked cap (one hit), a soldier in a flared helmet and web gear with a long rifle (two), a tall agent in a dark suit and dark glasses (four), a riot policeman behind a tall shield, a motorcycle policeman and a squid-like hunting machine. They fire bullets.",
+   "bytes": 348002,
+   "triangles": 6120,
+   "enemy_sets": [
+    "Agents"
+   ],
+   "prop_materials": [
+    "(DoNotEdit)LiveMat_Flat_Code",
+    "(DoNotEdit)LiveMat_Paint_Asphalt",
+    "(DoNotEdit)LiveMat_Paint_Concrete",
+    "(DoNotEdit)LiveMat_Paint_Glass",
+    "(DoNotEdit)LiveMat_Paint_Marble",
+    "(DoNotEdit)LiveMat_Paint_MarbleVein"
+   ],
+   "path": "mona-lisa-overdrive-system-failure/packs/overdrive.agents",
+   "preview": "mona-lisa-overdrive-system-failure/pack-overdrive.agents.png",
+   "levels": [
+    "mona-lisa-overdrive-system-failure"
+   ]
+  },
   {
    "id": "ringassault.covenant",
    "version": "1.1.0",
@@ -358,6 +1028,35 @@
    "preview": "halo-theme-ring-assault/pack-ringassault.covenant.png",
    "levels": [
     "halo-theme-ring-assault"
+   ]
+  },
+  {
+   "id": "sunkencity.splicers",
+   "version": "1.1.0",
+   "sha256": "f5f9ab4a1d64a1ea4765ba1ebedb4026f376a31d9bbf86b349774bfee4561fb2",
+   "name": "Splicers",
+   "author": "Gunkata",
+   "license": "MIT",
+   "description": "The masked citizens of a sunken art-deco city and the machines that guard it: a hunched thug in a rabbit mask and ragged evening wear (one hit), a gunman in a fedora and trench coat with a drum-fed gun (two), a diving-suit guardian with a porthole helmet and a great drill (four), a bird-masked citizen behind a bulkhead hatch, a rider on a security turret on wheels and a flying security bot. They fire orange-gold bolts.",
+   "bytes": 515017,
+   "triangles": 9426,
+   "enemy_sets": [
+    "Splicers"
+   ],
+   "prop_materials": [
+    "(DoNotEdit)LiveMat_Flat_Amber",
+    "(DoNotEdit)LiveMat_Flat_NeonGreen",
+    "(DoNotEdit)LiveMat_Flat_NeonPink",
+    "(DoNotEdit)LiveMat_Flat_NeonTeal",
+    "(DoNotEdit)LiveMat_Paint_DecoCopper",
+    "(DoNotEdit)LiveMat_Paint_DecoTeal",
+    "(DoNotEdit)LiveMat_Paint_DecoWood",
+    "(DoNotEdit)LiveMat_Paint_DeepSea"
+   ],
+   "path": "clash-sunken-city/packs/sunkencity.splicers",
+   "preview": "clash-sunken-city/pack-sunkencity.splicers.png",
+   "levels": [
+    "clash-sunken-city"
    ]
   }
  ]

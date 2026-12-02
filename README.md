@@ -1,6 +1,6 @@
 # Gunkata levels
 
-The level index for [Gunkata](https://github.com/mikecerisano/gunkata). Each folder under `levels/` is one level for Pistol Whip: the chart, scenery and set pieces, a manifest, a cover and preview frames.
+The level index for [Gunkata](https://github.com/GunkataMod/gunkata). Each folder under `levels/` is one level for Pistol Whip: the chart, scenery and set pieces, a manifest, a cover and preview frames.
 
 **Levels come without their song.** Each one links to the exact recording it was charted to. The Gunkata desktop app gets the song from that link, or takes a file you choose, checks that it is the same recording, lines up the start and builds the level for your headset. `tools/share_level.py install` in the main repository does the same from a terminal.
 
