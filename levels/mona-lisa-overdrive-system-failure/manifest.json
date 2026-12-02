@@ -21,7 +21,7 @@
   "action",
   "city"
  ],
- "added": null,
+ "added": "2026-12-02",
  "duration_seconds": 244.38,
  "tempo_bpm": 137.0,
  "difficulties": [
@@ -68,7 +68,7 @@
  },
  "requires": [
   "obstacleSet:Hidden",
-  "enemySet:Agents",
+  "enemySet:Enforcers",
   "materials:Flat",
   "materials:Paint",
   "material:(DoNotEdit)LiveMat_Flat_Code",
@@ -106,8 +106,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "4171bac2d971b05ec2fe3be8ecf52890e8500b1a8e09b655362c89f4465cbd2f",
-  "level_bytes": 2685200,
+  "level_sha256": "65237b79c508cb0238a13fe7d69152d5574b136cec4a5840fec5c8e20c05222c",
+  "level_bytes": 2685204,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
@@ -121,16 +121,16 @@
  },
  "packs": [
   {
-   "id": "overdrive.agents",
-   "version": "1.1.0",
-   "sha256": "4b5040f2ca9ff972d024fa97ce904a6b0e3abfcb810e95499f5864098f0c2f00",
-   "name": "Agents",
+   "id": "overdrive.enforcers",
+   "version": "1.2.0",
+   "sha256": "f4dede43219f593593b6131b93425d045b1b922fe3434e564aa4051263f70897",
+   "name": "Enforcers",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "The people of a simulated city turned against the player, told apart by outline: a security guard in a peaked cap (one hit), a soldier in a flared helmet and web gear with a long rifle (two), a tall agent in a dark suit and dark glasses (four), a riot policeman behind a tall shield, a motorcycle policeman and a squid-like hunting machine. They fire bullets.",
+   "description": "The people of a simulated city turned against the player, told apart by outline: a security guard in a peaked cap (one hit), a soldier in a flared helmet and web gear with a long rifle (two), a tall enforcer in a dark suit and dark glasses (four), a riot policeman behind a tall shield, a motorcycle policeman and a squid-like hunting machine. They fire bullets.",
    "builtin": false,
    "enemy_sets": [
-    "Agents"
+    "Enforcers"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Flat_Code",
@@ -140,10 +140,10 @@
     "(DoNotEdit)LiveMat_Paint_Marble",
     "(DoNotEdit)LiveMat_Paint_MarbleVein"
    ],
-   "path": "packs/overdrive.agents",
-   "bytes": 348002,
+   "path": "packs/overdrive.enforcers",
+   "bytes": 348277,
    "triangles": 6120,
-   "preview": "pack-overdrive.agents.png"
+   "preview": "pack-overdrive.enforcers.png"
   }
  ]
 }

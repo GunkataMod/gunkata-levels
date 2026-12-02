@@ -3,7 +3,7 @@
  "slug": "duel-of-the-fates-fall-to-darkness",
  "title": "Duel of the Fates - Fall to Darkness",
  "version": "1.0.0",
- "description": "A reactor of laser gates, a city under the sea, a works over rivers of lava, and the helmet at the end.",
+ "description": "A reactor of laser gates, a city under the sea, a works over rivers of lava, and the helmet at the end. To play it in Jedi mode: turn on Brawler, pick the Laser Sword, and turn on Deflector.",
  "song": {
   "title": "Duel Of The Fates",
   "artist": "Apashe"
@@ -22,7 +22,7 @@
   "lava",
   "sword"
  ],
- "added": null,
+ "added": "2026-12-02",
  "duration_seconds": 197.8707,
  "tempo_bpm": 147.0,
  "difficulties": [
@@ -69,7 +69,7 @@
  },
  "requires": [
   "obstacleSet:Hidden",
-  "enemySet:Droids",
+  "enemySet:Automatons",
   "materials:Flat",
   "materials:Paint"
  ],
@@ -86,9 +86,9 @@
   "Run_BeatShoot_Stop"
  ],
  "counts": {
-  "prop_models": 270,
-  "model_triangles": 95954,
-  "placed_triangles": 288546,
+  "prop_models": 221,
+  "model_triangles": 90182,
+  "placed_triangles": 286386,
   "ground_triangles": 172,
   "enemies": {
    "Normal": 209
@@ -99,8 +99,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "4a45cbec4278fd20d229672048a9920cd4913151b6724c09fd4438cab3cda0e0",
-  "level_bytes": 1245974,
+  "level_sha256": "5ca7fe50d4c3526621780e94b349b6a10f9c9e64535239c2531acfeb0f4328df",
+  "level_bytes": 1225353,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
@@ -114,16 +114,16 @@
  },
  "packs": [
   {
-   "id": "duelfates.droids",
-   "version": "1.3.0",
-   "sha256": "6e5f1f0e49c9b60aac2ab916d548d37cd7c0ad50188d4d0b239870617408bf4b",
-   "name": "Droids",
+   "id": "duelfates.automatons",
+   "version": "1.4.0",
+   "sha256": "06521babd7d2e592c18e18f09efb962b9054cbb90a071f86e1c0c0b69ffb64f8",
+   "name": "Automatons",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "A droid army told apart by outline: a rod-thin sand battle droid with a snouted head (one hit), a dark blue barrel-chested super droid with club forearms (two), a copper three-legged destroyer with twin arm cannons (four), the destroyer behind a blue bubble shield, a small black probe with a red eye, and a battle droid on a one-seat flying platform. They fire red bolts.",
+   "description": "A machine army told apart by outline: a rod-thin sand rodframe with a snouted head (one hit), a dark blue barrel-chested bulwark with club forearms (two), a copper three-legged crawler with twin arm cannons (four), the crawler behind a blue bubble shield, a small black seeker with a red eye, and a rodframe on a one-seat flying platform. They fire red bolts.",
    "builtin": false,
    "enemy_sets": [
-    "Droids"
+    "Automatons"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Additive_LaserGlow",
@@ -131,10 +131,10 @@
     "(DoNotEdit)LiveMat_Flat_LaserVeil",
     "(DoNotEdit)LiveMat_Glass_LaserWall"
    ],
-   "path": "packs/duelfates.droids",
-   "bytes": 474224,
+   "path": "packs/duelfates.automatons",
+   "bytes": 474651,
    "triangles": 8132,
-   "preview": "pack-duelfates.droids.png"
+   "preview": "pack-duelfates.automatons.png"
   }
  ]
 }

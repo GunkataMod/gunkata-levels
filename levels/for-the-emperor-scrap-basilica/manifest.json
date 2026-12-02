@@ -29,9 +29,9 @@
  ],
  "workout": {
   "squats_per_minute": 5.9,
-  "leans_per_minute": 17.2,
-  "strikes_per_minute": 18.3,
-  "intensity": 47.3
+  "leans_per_minute": 14.6,
+  "strikes_per_minute": 17.4,
+  "intensity": 43.8
  },
  "audio": {
   "file": "song.ogg",
@@ -87,21 +87,21 @@
   "Walk_Shoot_Stop"
  ],
  "counts": {
-  "prop_models": 129,
-  "model_triangles": 84907,
-  "placed_triangles": 185436,
+  "prop_models": 128,
+  "model_triangles": 84499,
+  "placed_triangles": 182580,
   "ground_triangles": 216,
   "enemies": {
-   "Normal": 347
+   "Normal": 322
   },
   "obstacles": {
-   "Normal": 104
+   "Normal": 93
   }
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "718388b08d4108231c6820d00ed6727a2ca6451b9df7ac56bdc65709f42df205",
-  "level_bytes": 1235632,
+  "level_sha256": "2e40113a652d96cd00918edeeba91160aec5a5ea112dfd7d8964421e960dba6c",
+  "level_bytes": 1229773,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

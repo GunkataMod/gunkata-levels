@@ -69,7 +69,7 @@
  },
  "requires": [
   "obstacleSet:Hidden",
-  "enemySet:Covenant",
+  "enemySet:Raiders",
   "materials:Flat",
   "materials:Paint"
  ],
@@ -101,8 +101,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "79451e53879658dcdfaccc0f7461635e40e2fe49586e28fa309169d473f9a1b2",
-  "level_bytes": 1662428,
+  "level_sha256": "bbd698855b9733b2e7ec12f4d70cc7a238adec1c545393ac83da9fb8fb6bc7f9",
+  "level_bytes": 1662426,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
@@ -116,22 +116,22 @@
  },
  "packs": [
   {
-   "id": "ringassault.covenant",
-   "version": "1.1.0",
-   "sha256": "9c443f92465257488e422a971d85449b96b5ce51c68786efda94545b3a440149",
-   "name": "Covenant",
+   "id": "ringassault.raiders",
+   "version": "1.2.0",
+   "sha256": "71ad2de493f09fc6804c297c2b4778f3be0b0ac80bf223de10929bbc54325fb6",
+   "name": "Raiders",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "Alien invaders told apart by outline: a short orange Grunt with a pyramid tank on its back (one hit), a tall blue Elite with a swept helmet, four open mandibles and legs bent the other way (two), a grey-brown ape of a Brute with long arms (four), a thin teal Jackal behind a round energy shield, a violet rider on a hover bike, and a floating one-eyed monitor. They fire fat green-white plasma bolts.",
+   "description": "Alien raiders told apart by outline: a short orange runt with a pyramid tank on its back (one hit), a tall blue champion with a swept helmet, four open mandibles and legs bent the other way (two), a grey-brown ape of a bruiser with long arms (four), a thin teal quillback behind a round energy shield, a violet rider on a hover bike, and a floating one-eyed orb. They fire fat green-white plasma bolts.",
    "builtin": false,
    "enemy_sets": [
-    "Covenant"
+    "Raiders"
    ],
    "prop_materials": [],
-   "path": "packs/ringassault.covenant",
-   "bytes": 435514,
+   "path": "packs/ringassault.raiders",
+   "bytes": 435428,
    "triangles": 7792,
-   "preview": "pack-ringassault.covenant.png"
+   "preview": "pack-ringassault.raiders.png"
   }
  ]
 }

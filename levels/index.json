@@ -26,7 +26,7 @@
     "underwater",
     "art-deco"
    ],
-   "added": null,
+   "added": "2026-12-02",
    "workout": {
     "squats_per_minute": 6.0,
     "leans_per_minute": 14.1,
@@ -46,7 +46,7 @@
    ],
    "requires": [
     "obstacleSet:Hidden",
-    "enemySet:Splicers",
+    "enemySet:Revellers",
     "materials:Flat",
     "materials:Paint",
     "material:(DoNotEdit)LiveMat_Flat_Amber",
@@ -83,8 +83,8 @@
     }
    },
    "level": "clash-sunken-city/level.gunkata.zip",
-   "level_sha256": "cd61c26ff136bc7740ff7d254d127e2a9ffd2f6e532a51927f31a2cb9249614b",
-   "level_bytes": 3552301,
+   "level_sha256": "22b0f210ff027fecbaf3604f9b4cd7f13cab8df0bb39beb5ee0b3ac48ce67ac2",
+   "level_bytes": 3552303,
    "cover": "clash-sunken-city/cover.png",
    "poster": "clash-sunken-city/poster.jpg",
    "previews": [
@@ -97,14 +97,14 @@
    "intensity_band": "high",
    "packs": [
     {
-     "id": "sunkencity.splicers",
-     "version": "1.1.0",
-     "sha256": "f5f9ab4a1d64a1ea4765ba1ebedb4026f376a31d9bbf86b349774bfee4561fb2",
-     "name": "Splicers",
+     "id": "sunkencity.revellers",
+     "version": "1.2.0",
+     "sha256": "8540a094258abb4be012dd4415d30bbaea002202570306ee0604d0b16cdd2e18",
+     "name": "Revellers",
      "author": "Gunkata",
      "builtin": false,
      "enemy_sets": [
-      "Splicers"
+      "Revellers"
      ],
      "prop_materials": [
       "(DoNotEdit)LiveMat_Flat_Amber",
@@ -116,7 +116,7 @@
       "(DoNotEdit)LiveMat_Paint_DecoWood",
       "(DoNotEdit)LiveMat_Paint_DeepSea"
      ],
-     "preview": "clash-sunken-city/pack-sunkencity.splicers.png"
+     "preview": "clash-sunken-city/pack-sunkencity.revellers.png"
     }
    ]
   },
@@ -189,8 +189,8 @@
     }
    },
    "level": "derezzed-grid-pursuit/level.gunkata.zip",
-   "level_sha256": "8e38859284bd80440ebc498f5aba85eabac17604aba4fc1bf5bb16ef88108f20",
-   "level_bytes": 359601,
+   "level_sha256": "c3f4e29ca941c593aca765fcb8ddad0d29a074eccae498fb4b81f7bcdb015677",
+   "level_bytes": 359603,
    "cover": "derezzed-grid-pursuit/cover.png",
    "poster": "derezzed-grid-pursuit/poster.jpg",
    "previews": [
@@ -208,7 +208,7 @@
    "manifest": "duel-of-the-fates-fall-to-darkness/manifest.json",
    "title": "Duel of the Fates - Fall to Darkness",
    "version": "1.0.0",
-   "description": "A reactor of laser gates, a city under the sea, a works over rivers of lava, and the helmet at the end.",
+   "description": "A reactor of laser gates, a city under the sea, a works over rivers of lava, and the helmet at the end. To play it in Jedi mode: turn on Brawler, pick the Laser Sword, and turn on Deflector.",
    "song": {
     "title": "Duel Of The Fates",
     "artist": "Apashe"
@@ -223,7 +223,7 @@
     "lava",
     "sword"
    ],
-   "added": null,
+   "added": "2026-12-02",
    "workout": {
     "squats_per_minute": 2.7,
     "leans_per_minute": 14.9,
@@ -243,7 +243,7 @@
    ],
    "requires": [
     "obstacleSet:Hidden",
-    "enemySet:Droids",
+    "enemySet:Automatons",
     "materials:Flat",
     "materials:Paint"
    ],
@@ -260,9 +260,9 @@
     "Run_BeatShoot_Stop"
    ],
    "counts": {
-    "prop_models": 270,
-    "model_triangles": 95954,
-    "placed_triangles": 288546,
+    "prop_models": 221,
+    "model_triangles": 90182,
+    "placed_triangles": 286386,
     "ground_triangles": 172,
     "enemies": {
      "Normal": 209
@@ -272,8 +272,8 @@
     }
    },
    "level": "duel-of-the-fates-fall-to-darkness/level.gunkata.zip",
-   "level_sha256": "4a45cbec4278fd20d229672048a9920cd4913151b6724c09fd4438cab3cda0e0",
-   "level_bytes": 1245974,
+   "level_sha256": "5ca7fe50d4c3526621780e94b349b6a10f9c9e64535239c2531acfeb0f4328df",
+   "level_bytes": 1225353,
    "cover": "duel-of-the-fates-fall-to-darkness/cover.png",
    "poster": "duel-of-the-fates-fall-to-darkness/poster.jpg",
    "previews": [
@@ -286,14 +286,14 @@
    "intensity_band": "moderate",
    "packs": [
     {
-     "id": "duelfates.droids",
-     "version": "1.3.0",
-     "sha256": "6e5f1f0e49c9b60aac2ab916d548d37cd7c0ad50188d4d0b239870617408bf4b",
-     "name": "Droids",
+     "id": "duelfates.automatons",
+     "version": "1.4.0",
+     "sha256": "06521babd7d2e592c18e18f09efb962b9054cbb90a071f86e1c0c0b69ffb64f8",
+     "name": "Automatons",
      "author": "Gunkata",
      "builtin": false,
      "enemy_sets": [
-      "Droids"
+      "Automatons"
      ],
      "prop_materials": [
       "(DoNotEdit)LiveMat_Additive_LaserGlow",
@@ -301,7 +301,7 @@
       "(DoNotEdit)LiveMat_Flat_LaserVeil",
       "(DoNotEdit)LiveMat_Glass_LaserWall"
      ],
-     "preview": "duel-of-the-fates-fall-to-darkness/pack-duelfates.droids.png"
+     "preview": "duel-of-the-fates-fall-to-darkness/pack-duelfates.automatons.png"
     }
    ]
   },
@@ -328,9 +328,9 @@
    "added": "2026-11-29",
    "workout": {
     "squats_per_minute": 5.9,
-    "leans_per_minute": 17.2,
-    "strikes_per_minute": 18.3,
-    "intensity": 47.3
+    "leans_per_minute": 14.6,
+    "strikes_per_minute": 17.4,
+    "intensity": 43.8
    },
    "page": "index.html#for-the-emperor-scrap-basilica",
    "audio_included": false,
@@ -364,20 +364,20 @@
     "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 129,
-    "model_triangles": 84907,
-    "placed_triangles": 185436,
+    "prop_models": 128,
+    "model_triangles": 84499,
+    "placed_triangles": 182580,
     "ground_triangles": 216,
     "enemies": {
-     "Normal": 347
+     "Normal": 322
     },
     "obstacles": {
-     "Normal": 104
+     "Normal": 93
     }
    },
    "level": "for-the-emperor-scrap-basilica/level.gunkata.zip",
-   "level_sha256": "718388b08d4108231c6820d00ed6727a2ca6451b9df7ac56bdc65709f42df205",
-   "level_bytes": 1235632,
+   "level_sha256": "2e40113a652d96cd00918edeeba91160aec5a5ea112dfd7d8964421e960dba6c",
+   "level_bytes": 1229773,
    "cover": "for-the-emperor-scrap-basilica/cover.png",
    "poster": "for-the-emperor-scrap-basilica/poster.jpg",
    "previews": [
@@ -385,8 +385,8 @@
     "for-the-emperor-scrap-basilica/preview-2.png",
     "for-the-emperor-scrap-basilica/preview-3.png"
    ],
-   "enemies_per_minute": 81.6,
-   "moves_per_minute": 23.1,
+   "enemies_per_minute": 75.7,
+   "moves_per_minute": 20.5,
    "intensity_band": "high"
   },
   {
@@ -458,7 +458,7 @@
     }
    },
    "level": "genesis-hotel-after-hours/level.gunkata.zip",
-   "level_sha256": "a8f3b06a187c99bf1f24521d84942d951cbab8005965ca50308a4d9eb2740be5",
+   "level_sha256": "400804824c3b0860ebfff911c70ad23010e68f2192d8ea1b393f2e1907938a1b",
    "level_bytes": 398104,
    "cover": "genesis-hotel-after-hours/cover.png",
    "poster": "genesis-hotel-after-hours/poster.jpg",
@@ -512,7 +512,7 @@
    ],
    "requires": [
     "obstacleSet:Hidden",
-    "enemySet:Covenant",
+    "enemySet:Raiders",
     "materials:Flat",
     "materials:Paint"
    ],
@@ -543,8 +543,8 @@
     }
    },
    "level": "halo-theme-ring-assault/level.gunkata.zip",
-   "level_sha256": "79451e53879658dcdfaccc0f7461635e40e2fe49586e28fa309169d473f9a1b2",
-   "level_bytes": 1662428,
+   "level_sha256": "bbd698855b9733b2e7ec12f4d70cc7a238adec1c545393ac83da9fb8fb6bc7f9",
+   "level_bytes": 1662426,
    "cover": "halo-theme-ring-assault/cover.png",
    "poster": "halo-theme-ring-assault/poster.jpg",
    "previews": [
@@ -557,17 +557,17 @@
    "intensity_band": "high",
    "packs": [
     {
-     "id": "ringassault.covenant",
-     "version": "1.1.0",
-     "sha256": "9c443f92465257488e422a971d85449b96b5ce51c68786efda94545b3a440149",
-     "name": "Covenant",
+     "id": "ringassault.raiders",
+     "version": "1.2.0",
+     "sha256": "71ad2de493f09fc6804c297c2b4778f3be0b0ac80bf223de10929bbc54325fb6",
+     "name": "Raiders",
      "author": "Gunkata",
      "builtin": false,
      "enemy_sets": [
-      "Covenant"
+      "Raiders"
      ],
      "prop_materials": [],
-     "preview": "halo-theme-ring-assault/pack-ringassault.covenant.png"
+     "preview": "halo-theme-ring-assault/pack-ringassault.raiders.png"
     }
    ]
   },
@@ -591,7 +591,7 @@
     "pirates",
     "sea"
    ],
-   "added": null,
+   "added": "2026-12-02",
    "workout": {
     "squats_per_minute": 4.3,
     "leans_per_minute": 16.4,
@@ -611,7 +611,7 @@
    ],
    "requires": [
     "obstacleSet:Hidden",
-    "enemySet:CursedCrew",
+    "enemySet:DrownedCrew",
     "materials:Flat",
     "materials:Paint",
     "material:(DoNotEdit)LiveMat_Paint_BeachSand",
@@ -641,8 +641,8 @@
     }
    },
    "level": "he-s-a-pirate-black-tide/level.gunkata.zip",
-   "level_sha256": "e5cf87ade97a56a9d3660703f23e8cae969f1187b217961bef1e95c8461aca59",
-   "level_bytes": 3696580,
+   "level_sha256": "081d45acfd14fa351e511b73e70c29d68ccc09181677f90c71a84f355936ed43",
+   "level_bytes": 3696584,
    "cover": "he-s-a-pirate-black-tide/cover.png",
    "poster": "he-s-a-pirate-black-tide/poster.jpg",
    "previews": [
@@ -655,20 +655,20 @@
    "intensity_band": "high",
    "packs": [
     {
-     "id": "blacktide.cursedcrew",
-     "version": "1.1.0",
-     "sha256": "d2a416cfba10a8dd063b895e43d2b04bb2ddcb5f3e7eb15d6b3c645ad6ee5181",
-     "name": "CursedCrew",
+     "id": "blacktide.drownedcrew",
+     "version": "1.2.0",
+     "sha256": "3bc65e0560effdf3f0bfc3d489c671d0e85a748f99c732371672737d048b6b6a",
+     "name": "DrownedCrew",
      "author": "Gunkata",
      "builtin": false,
      "enemy_sets": [
-      "CursedCrew"
+      "DrownedCrew"
      ],
      "prop_materials": [
       "(DoNotEdit)LiveMat_Paint_BeachSand",
       "(DoNotEdit)LiveMat_Paint_WetSand"
      ],
-     "preview": "he-s-a-pirate-black-tide/pack-blacktide.cursedcrew.png"
+     "preview": "he-s-a-pirate-black-tide/pack-blacktide.drownedcrew.png"
     }
    ]
   },
@@ -694,7 +694,7 @@
     "snow",
     "chase"
    ],
-   "added": null,
+   "added": "2026-12-02",
    "workout": {
     "squats_per_minute": 8.0,
     "leans_per_minute": 32.7,
@@ -714,7 +714,7 @@
    ],
    "requires": [
     "obstacleSet:Hidden",
-    "enemySet:Imperials",
+    "enemySet:Legion",
     "materials:Flat",
     "materials:Paint",
     "material:(DoNotEdit)LiveMat_Flat_SkyBlue",
@@ -749,8 +749,8 @@
     }
    },
    "level": "main-theme-rebel-run/level.gunkata.zip",
-   "level_sha256": "e025b3e8ee91fb0a9fffc1cdb81efa53ca821883feb172d7bb0372a3b89c3369",
-   "level_bytes": 1446578,
+   "level_sha256": "244f999c2ee0a95a4e832df993467581a8bbbba540c2b0c4395b3840b3ab5b5e",
+   "level_bytes": 1446570,
    "cover": "main-theme-rebel-run/cover.png",
    "poster": "main-theme-rebel-run/poster.jpg",
    "previews": [
@@ -763,14 +763,14 @@
    "intensity_band": "high",
    "packs": [
     {
-     "id": "maintheme.imperials",
-     "version": "2.3.0",
-     "sha256": "2bb6535f52b1e3274c0c20181694854936423b4ad702c5de7c8d54bf29436e92",
-     "name": "Imperials",
+     "id": "maintheme.legion",
+     "version": "2.4.0",
+     "sha256": "21f7a309a5d34a02747a3060cfd4f8a7facead600d1fa5f597f1c4b8d798db48",
+     "name": "Legion",
      "author": "Gunkata",
      "builtin": false,
      "enemy_sets": [
-      "Imperials"
+      "Legion"
      ],
      "prop_materials": [
       "(DoNotEdit)LiveMat_Additive_BlastGlow",
@@ -785,7 +785,7 @@
       "(DoNotEdit)LiveMat_Paint_RustBrown",
       "(DoNotEdit)LiveMat_Paint_Sandstone"
      ],
-     "preview": "main-theme-rebel-run/pack-maintheme.imperials.png"
+     "preview": "main-theme-rebel-run/pack-maintheme.legion.png"
     }
    ]
   },
@@ -809,7 +809,7 @@
     "action",
     "city"
    ],
-   "added": null,
+   "added": "2026-12-02",
    "workout": {
     "squats_per_minute": 7.9,
     "leans_per_minute": 9.1,
@@ -829,7 +829,7 @@
    ],
    "requires": [
     "obstacleSet:Hidden",
-    "enemySet:Agents",
+    "enemySet:Enforcers",
     "materials:Flat",
     "materials:Paint",
     "material:(DoNotEdit)LiveMat_Flat_Code",
@@ -866,8 +866,8 @@
     }
    },
    "level": "mona-lisa-overdrive-system-failure/level.gunkata.zip",
-   "level_sha256": "4171bac2d971b05ec2fe3be8ecf52890e8500b1a8e09b655362c89f4465cbd2f",
-   "level_bytes": 2685200,
+   "level_sha256": "65237b79c508cb0238a13fe7d69152d5574b136cec4a5840fec5c8e20c05222c",
+   "level_bytes": 2685204,
    "cover": "mona-lisa-overdrive-system-failure/cover.png",
    "poster": "mona-lisa-overdrive-system-failure/poster.jpg",
    "previews": [
@@ -880,14 +880,14 @@
    "intensity_band": "moderate",
    "packs": [
     {
-     "id": "overdrive.agents",
-     "version": "1.1.0",
-     "sha256": "4b5040f2ca9ff972d024fa97ce904a6b0e3abfcb810e95499f5864098f0c2f00",
-     "name": "Agents",
+     "id": "overdrive.enforcers",
+     "version": "1.2.0",
+     "sha256": "f4dede43219f593593b6131b93425d045b1b922fe3434e564aa4051263f70897",
+     "name": "Enforcers",
      "author": "Gunkata",
      "builtin": false,
      "enemy_sets": [
-      "Agents"
+      "Enforcers"
      ],
      "prop_materials": [
       "(DoNotEdit)LiveMat_Flat_Code",
@@ -897,47 +897,47 @@
       "(DoNotEdit)LiveMat_Paint_Marble",
       "(DoNotEdit)LiveMat_Paint_MarbleVein"
      ],
-     "preview": "mona-lisa-overdrive-system-failure/pack-overdrive.agents.png"
+     "preview": "mona-lisa-overdrive-system-failure/pack-overdrive.enforcers.png"
     }
    ]
   }
  ],
  "packs": [
   {
-   "id": "blacktide.cursedcrew",
-   "version": "1.1.0",
-   "sha256": "d2a416cfba10a8dd063b895e43d2b04bb2ddcb5f3e7eb15d6b3c645ad6ee5181",
-   "name": "CursedCrew",
+   "id": "blacktide.drownedcrew",
+   "version": "1.2.0",
+   "sha256": "3bc65e0560effdf3f0bfc3d489c671d0e85a748f99c732371672737d048b6b6a",
+   "name": "DrownedCrew",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "A cursed pirate crew told apart by outline: a bandanaed skeleton deckhand in a torn shirt (one hit), a crimson officer in a tricorn and long coat with a cutlass (two), the tentacle-bearded sea captain in a horned hat with a crab claw (four), a sailor behind a hatch grating, a skeleton riding a sea beast, and a lit powder bomb. They fire musket balls.",
-   "bytes": 505926,
+   "description": "A drowned pirate crew told apart by outline: a bandanaed skeleton deckhand in a torn shirt (one hit), a crimson officer in a tricorn and long coat with a cutlass (two), the tentacle-bearded sea captain in a horned hat with a crab claw (four), a sailor behind a hatch grating, a skeleton riding a sea beast, and a lit powder bomb. They fire musket balls.",
+   "bytes": 506019,
    "triangles": 8718,
    "enemy_sets": [
-    "CursedCrew"
+    "DrownedCrew"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Paint_BeachSand",
     "(DoNotEdit)LiveMat_Paint_WetSand"
    ],
-   "path": "he-s-a-pirate-black-tide/packs/blacktide.cursedcrew",
-   "preview": "he-s-a-pirate-black-tide/pack-blacktide.cursedcrew.png",
+   "path": "he-s-a-pirate-black-tide/packs/blacktide.drownedcrew",
+   "preview": "he-s-a-pirate-black-tide/pack-blacktide.drownedcrew.png",
    "levels": [
     "he-s-a-pirate-black-tide"
    ]
   },
   {
-   "id": "duelfates.droids",
-   "version": "1.3.0",
-   "sha256": "6e5f1f0e49c9b60aac2ab916d548d37cd7c0ad50188d4d0b239870617408bf4b",
-   "name": "Droids",
+   "id": "duelfates.automatons",
+   "version": "1.4.0",
+   "sha256": "06521babd7d2e592c18e18f09efb962b9054cbb90a071f86e1c0c0b69ffb64f8",
+   "name": "Automatons",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "A droid army told apart by outline: a rod-thin sand battle droid with a snouted head (one hit), a dark blue barrel-chested super droid with club forearms (two), a copper three-legged destroyer with twin arm cannons (four), the destroyer behind a blue bubble shield, a small black probe with a red eye, and a battle droid on a one-seat flying platform. They fire red bolts.",
-   "bytes": 474224,
+   "description": "A machine army told apart by outline: a rod-thin sand rodframe with a snouted head (one hit), a dark blue barrel-chested bulwark with club forearms (two), a copper three-legged crawler with twin arm cannons (four), the crawler behind a blue bubble shield, a small black seeker with a red eye, and a rodframe on a one-seat flying platform. They fire red bolts.",
+   "bytes": 474651,
    "triangles": 8132,
    "enemy_sets": [
-    "Droids"
+    "Automatons"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Additive_LaserGlow",
@@ -945,24 +945,24 @@
     "(DoNotEdit)LiveMat_Flat_LaserVeil",
     "(DoNotEdit)LiveMat_Glass_LaserWall"
    ],
-   "path": "duel-of-the-fates-fall-to-darkness/packs/duelfates.droids",
-   "preview": "duel-of-the-fates-fall-to-darkness/pack-duelfates.droids.png",
+   "path": "duel-of-the-fates-fall-to-darkness/packs/duelfates.automatons",
+   "preview": "duel-of-the-fates-fall-to-darkness/pack-duelfates.automatons.png",
    "levels": [
     "duel-of-the-fates-fall-to-darkness"
    ]
   },
   {
-   "id": "maintheme.imperials",
-   "version": "2.3.0",
-   "sha256": "2bb6535f52b1e3274c0c20181694854936423b4ad702c5de7c8d54bf29436e92",
-   "name": "Imperials",
+   "id": "maintheme.legion",
+   "version": "2.4.0",
+   "sha256": "21f7a309a5d34a02747a3060cfd4f8a7facead600d1fa5f597f1c4b8d798db48",
+   "name": "Legion",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "An empire's soldiers, sculpted from the films' costumes and told apart by outline: a white armoured trooper with the domed, frowning helmet and shoulder bells (one hit), a taller fighter pilot in black with breather hoses and a lit chest box (two), a tall crimson guard in a floor-length robe and cape with a pointed face plate and a pike (four), a snow trooper with a brimmed helmet, cowl and skirt behind a blast shield, a scout on a speeder bike and a floating probe droid. They fire red bolts.",
-   "bytes": 629039,
+   "description": "A legion of an empire, told apart by outline: a white armoured legionary with a domed, frowning helmet and shoulder bells (one hit), a taller aviator in black with breather hoses and a lit chest box (two), a tall crimson warden in a floor-length robe and cape with a pointed face plate and a pike (four), a frost guard with a brimmed helmet, cowl and skirt behind a blast shield, an outrider on a hover bike and a floating seeker machine. They fire red bolts.",
+   "bytes": 628716,
    "triangles": 11388,
    "enemy_sets": [
-    "Imperials"
+    "Legion"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Additive_BlastGlow",
@@ -977,24 +977,24 @@
     "(DoNotEdit)LiveMat_Paint_RustBrown",
     "(DoNotEdit)LiveMat_Paint_Sandstone"
    ],
-   "path": "main-theme-rebel-run/packs/maintheme.imperials",
-   "preview": "main-theme-rebel-run/pack-maintheme.imperials.png",
+   "path": "main-theme-rebel-run/packs/maintheme.legion",
+   "preview": "main-theme-rebel-run/pack-maintheme.legion.png",
    "levels": [
     "main-theme-rebel-run"
    ]
   },
   {
-   "id": "overdrive.agents",
-   "version": "1.1.0",
-   "sha256": "4b5040f2ca9ff972d024fa97ce904a6b0e3abfcb810e95499f5864098f0c2f00",
-   "name": "Agents",
+   "id": "overdrive.enforcers",
+   "version": "1.2.0",
+   "sha256": "f4dede43219f593593b6131b93425d045b1b922fe3434e564aa4051263f70897",
+   "name": "Enforcers",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "The people of a simulated city turned against the player, told apart by outline: a security guard in a peaked cap (one hit), a soldier in a flared helmet and web gear with a long rifle (two), a tall agent in a dark suit and dark glasses (four), a riot policeman behind a tall shield, a motorcycle policeman and a squid-like hunting machine. They fire bullets.",
-   "bytes": 348002,
+   "description": "The people of a simulated city turned against the player, told apart by outline: a security guard in a peaked cap (one hit), a soldier in a flared helmet and web gear with a long rifle (two), a tall enforcer in a dark suit and dark glasses (four), a riot policeman behind a tall shield, a motorcycle policeman and a squid-like hunting machine. They fire bullets.",
+   "bytes": 348277,
    "triangles": 6120,
    "enemy_sets": [
-    "Agents"
+    "Enforcers"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Flat_Code",
@@ -1004,44 +1004,44 @@
     "(DoNotEdit)LiveMat_Paint_Marble",
     "(DoNotEdit)LiveMat_Paint_MarbleVein"
    ],
-   "path": "mona-lisa-overdrive-system-failure/packs/overdrive.agents",
-   "preview": "mona-lisa-overdrive-system-failure/pack-overdrive.agents.png",
+   "path": "mona-lisa-overdrive-system-failure/packs/overdrive.enforcers",
+   "preview": "mona-lisa-overdrive-system-failure/pack-overdrive.enforcers.png",
    "levels": [
     "mona-lisa-overdrive-system-failure"
    ]
   },
   {
-   "id": "ringassault.covenant",
-   "version": "1.1.0",
-   "sha256": "9c443f92465257488e422a971d85449b96b5ce51c68786efda94545b3a440149",
-   "name": "Covenant",
+   "id": "ringassault.raiders",
+   "version": "1.2.0",
+   "sha256": "71ad2de493f09fc6804c297c2b4778f3be0b0ac80bf223de10929bbc54325fb6",
+   "name": "Raiders",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "Alien invaders told apart by outline: a short orange Grunt with a pyramid tank on its back (one hit), a tall blue Elite with a swept helmet, four open mandibles and legs bent the other way (two), a grey-brown ape of a Brute with long arms (four), a thin teal Jackal behind a round energy shield, a violet rider on a hover bike, and a floating one-eyed monitor. They fire fat green-white plasma bolts.",
-   "bytes": 435514,
+   "description": "Alien raiders told apart by outline: a short orange runt with a pyramid tank on its back (one hit), a tall blue champion with a swept helmet, four open mandibles and legs bent the other way (two), a grey-brown ape of a bruiser with long arms (four), a thin teal quillback behind a round energy shield, a violet rider on a hover bike, and a floating one-eyed orb. They fire fat green-white plasma bolts.",
+   "bytes": 435428,
    "triangles": 7792,
    "enemy_sets": [
-    "Covenant"
+    "Raiders"
    ],
    "prop_materials": [],
-   "path": "halo-theme-ring-assault/packs/ringassault.covenant",
-   "preview": "halo-theme-ring-assault/pack-ringassault.covenant.png",
+   "path": "halo-theme-ring-assault/packs/ringassault.raiders",
+   "preview": "halo-theme-ring-assault/pack-ringassault.raiders.png",
    "levels": [
     "halo-theme-ring-assault"
    ]
   },
   {
-   "id": "sunkencity.splicers",
-   "version": "1.1.0",
-   "sha256": "f5f9ab4a1d64a1ea4765ba1ebedb4026f376a31d9bbf86b349774bfee4561fb2",
-   "name": "Splicers",
+   "id": "sunkencity.revellers",
+   "version": "1.2.0",
+   "sha256": "8540a094258abb4be012dd4415d30bbaea002202570306ee0604d0b16cdd2e18",
+   "name": "Revellers",
    "author": "Gunkata",
    "license": "MIT",
    "description": "The masked citizens of a sunken art-deco city and the machines that guard it: a hunched thug in a rabbit mask and ragged evening wear (one hit), a gunman in a fedora and trench coat with a drum-fed gun (two), a diving-suit guardian with a porthole helmet and a great drill (four), a bird-masked citizen behind a bulkhead hatch, a rider on a security turret on wheels and a flying security bot. They fire orange-gold bolts.",
-   "bytes": 515017,
+   "bytes": 515115,
    "triangles": 9426,
    "enemy_sets": [
-    "Splicers"
+    "Revellers"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Flat_Amber",
@@ -1053,8 +1053,8 @@
     "(DoNotEdit)LiveMat_Paint_DecoWood",
     "(DoNotEdit)LiveMat_Paint_DeepSea"
    ],
-   "path": "clash-sunken-city/packs/sunkencity.splicers",
-   "preview": "clash-sunken-city/pack-sunkencity.splicers.png",
+   "path": "clash-sunken-city/packs/sunkencity.revellers",
+   "preview": "clash-sunken-city/pack-sunkencity.revellers.png",
    "levels": [
     "clash-sunken-city"
    ]

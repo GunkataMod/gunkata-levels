@@ -21,7 +21,7 @@
   "pirates",
   "sea"
  ],
- "added": null,
+ "added": "2026-12-02",
  "duration_seconds": 183.18,
  "tempo_bpm": 135.0,
  "difficulties": [
@@ -68,7 +68,7 @@
  },
  "requires": [
   "obstacleSet:Hidden",
-  "enemySet:CursedCrew",
+  "enemySet:DrownedCrew",
   "materials:Flat",
   "materials:Paint",
   "material:(DoNotEdit)LiveMat_Paint_BeachSand",
@@ -99,8 +99,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "e5cf87ade97a56a9d3660703f23e8cae969f1187b217961bef1e95c8461aca59",
-  "level_bytes": 3696580,
+  "level_sha256": "081d45acfd14fa351e511b73e70c29d68ccc09181677f90c71a84f355936ed43",
+  "level_bytes": 3696584,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
@@ -114,25 +114,25 @@
  },
  "packs": [
   {
-   "id": "blacktide.cursedcrew",
-   "version": "1.1.0",
-   "sha256": "d2a416cfba10a8dd063b895e43d2b04bb2ddcb5f3e7eb15d6b3c645ad6ee5181",
-   "name": "CursedCrew",
+   "id": "blacktide.drownedcrew",
+   "version": "1.2.0",
+   "sha256": "3bc65e0560effdf3f0bfc3d489c671d0e85a748f99c732371672737d048b6b6a",
+   "name": "DrownedCrew",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "A cursed pirate crew told apart by outline: a bandanaed skeleton deckhand in a torn shirt (one hit), a crimson officer in a tricorn and long coat with a cutlass (two), the tentacle-bearded sea captain in a horned hat with a crab claw (four), a sailor behind a hatch grating, a skeleton riding a sea beast, and a lit powder bomb. They fire musket balls.",
+   "description": "A drowned pirate crew told apart by outline: a bandanaed skeleton deckhand in a torn shirt (one hit), a crimson officer in a tricorn and long coat with a cutlass (two), the tentacle-bearded sea captain in a horned hat with a crab claw (four), a sailor behind a hatch grating, a skeleton riding a sea beast, and a lit powder bomb. They fire musket balls.",
    "builtin": false,
    "enemy_sets": [
-    "CursedCrew"
+    "DrownedCrew"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Paint_BeachSand",
     "(DoNotEdit)LiveMat_Paint_WetSand"
    ],
-   "path": "packs/blacktide.cursedcrew",
-   "bytes": 505926,
+   "path": "packs/blacktide.drownedcrew",
+   "bytes": 506019,
    "triangles": 8718,
-   "preview": "pack-blacktide.cursedcrew.png"
+   "preview": "pack-blacktide.drownedcrew.png"
   }
  ]
 }

@@ -21,7 +21,7 @@
   "underwater",
   "art-deco"
  ],
- "added": null,
+ "added": "2026-12-02",
  "duration_seconds": 229.2,
  "tempo_bpm": 127.0,
  "difficulties": [
@@ -68,7 +68,7 @@
  },
  "requires": [
   "obstacleSet:Hidden",
-  "enemySet:Splicers",
+  "enemySet:Revellers",
   "materials:Flat",
   "materials:Paint",
   "material:(DoNotEdit)LiveMat_Flat_Amber",
@@ -106,8 +106,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "cd61c26ff136bc7740ff7d254d127e2a9ffd2f6e532a51927f31a2cb9249614b",
-  "level_bytes": 3552301,
+  "level_sha256": "22b0f210ff027fecbaf3604f9b4cd7f13cab8df0bb39beb5ee0b3ac48ce67ac2",
+  "level_bytes": 3552303,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
@@ -121,16 +121,16 @@
  },
  "packs": [
   {
-   "id": "sunkencity.splicers",
-   "version": "1.1.0",
-   "sha256": "f5f9ab4a1d64a1ea4765ba1ebedb4026f376a31d9bbf86b349774bfee4561fb2",
-   "name": "Splicers",
+   "id": "sunkencity.revellers",
+   "version": "1.2.0",
+   "sha256": "8540a094258abb4be012dd4415d30bbaea002202570306ee0604d0b16cdd2e18",
+   "name": "Revellers",
    "author": "Gunkata",
    "license": "MIT",
    "description": "The masked citizens of a sunken art-deco city and the machines that guard it: a hunched thug in a rabbit mask and ragged evening wear (one hit), a gunman in a fedora and trench coat with a drum-fed gun (two), a diving-suit guardian with a porthole helmet and a great drill (four), a bird-masked citizen behind a bulkhead hatch, a rider on a security turret on wheels and a flying security bot. They fire orange-gold bolts.",
    "builtin": false,
    "enemy_sets": [
-    "Splicers"
+    "Revellers"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Flat_Amber",
@@ -142,10 +142,10 @@
     "(DoNotEdit)LiveMat_Paint_DecoWood",
     "(DoNotEdit)LiveMat_Paint_DeepSea"
    ],
-   "path": "packs/sunkencity.splicers",
-   "bytes": 515017,
+   "path": "packs/sunkencity.revellers",
+   "bytes": 515115,
    "triangles": 9426,
-   "preview": "pack-sunkencity.splicers.png"
+   "preview": "pack-sunkencity.revellers.png"
   }
  ]
 }

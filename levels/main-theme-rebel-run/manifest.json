@@ -23,7 +23,7 @@
   "snow",
   "chase"
  ],
- "added": null,
+ "added": "2026-12-02",
  "duration_seconds": 194.3507,
  "tempo_bpm": 128.0,
  "difficulties": [
@@ -70,7 +70,7 @@
  },
  "requires": [
   "obstacleSet:Hidden",
-  "enemySet:Imperials",
+  "enemySet:Legion",
   "materials:Flat",
   "materials:Paint",
   "material:(DoNotEdit)LiveMat_Flat_SkyBlue",
@@ -106,8 +106,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "e025b3e8ee91fb0a9fffc1cdb81efa53ca821883feb172d7bb0372a3b89c3369",
-  "level_bytes": 1446578,
+  "level_sha256": "244f999c2ee0a95a4e832df993467581a8bbbba540c2b0c4395b3840b3ab5b5e",
+  "level_bytes": 1446570,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
@@ -121,16 +121,16 @@
  },
  "packs": [
   {
-   "id": "maintheme.imperials",
-   "version": "2.3.0",
-   "sha256": "2bb6535f52b1e3274c0c20181694854936423b4ad702c5de7c8d54bf29436e92",
-   "name": "Imperials",
+   "id": "maintheme.legion",
+   "version": "2.4.0",
+   "sha256": "21f7a309a5d34a02747a3060cfd4f8a7facead600d1fa5f597f1c4b8d798db48",
+   "name": "Legion",
    "author": "Gunkata",
    "license": "MIT",
-   "description": "An empire's soldiers, sculpted from the films' costumes and told apart by outline: a white armoured trooper with the domed, frowning helmet and shoulder bells (one hit), a taller fighter pilot in black with breather hoses and a lit chest box (two), a tall crimson guard in a floor-length robe and cape with a pointed face plate and a pike (four), a snow trooper with a brimmed helmet, cowl and skirt behind a blast shield, a scout on a speeder bike and a floating probe droid. They fire red bolts.",
+   "description": "A legion of an empire, told apart by outline: a white armoured legionary with a domed, frowning helmet and shoulder bells (one hit), a taller aviator in black with breather hoses and a lit chest box (two), a tall crimson warden in a floor-length robe and cape with a pointed face plate and a pike (four), a frost guard with a brimmed helmet, cowl and skirt behind a blast shield, an outrider on a hover bike and a floating seeker machine. They fire red bolts.",
    "builtin": false,
    "enemy_sets": [
-    "Imperials"
+    "Legion"
    ],
    "prop_materials": [
     "(DoNotEdit)LiveMat_Additive_BlastGlow",
@@ -145,10 +145,10 @@
     "(DoNotEdit)LiveMat_Paint_RustBrown",
     "(DoNotEdit)LiveMat_Paint_Sandstone"
    ],
-   "path": "packs/maintheme.imperials",
-   "bytes": 629039,
+   "path": "packs/maintheme.legion",
+   "bytes": 628716,
    "triangles": 11388,
-   "preview": "pack-maintheme.imperials.png"
+   "preview": "pack-maintheme.legion.png"
   }
  ]
 }
